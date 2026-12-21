@@ -106,7 +106,7 @@
     "name": "motty",
     "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
     "avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
-    "stars": 4987,
+    "stars": 4989,
     "license": "Apache-2.0",
     "repoUrl": "https://github.com/t8y2/motty",
     "releases": [
@@ -256,7 +256,7 @@
     "name": "hatchzip",
     "description": "HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.",
     "avatar": "https://avatars.githubusercontent.com/u/77008538?v=4",
-    "stars": 3888,
+    "stars": 3889,
     "license": "Apache-2.0",
     "repoUrl": "https://github.com/xevrion/hatchzip",
     "releases": [
@@ -666,7 +666,7 @@
     "name": "rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
-    "stars": 914,
+    "stars": 917,
     "license": "MIT",
     "repoUrl": "https://github.com/rustyardorg/rustyard",
     "releases": [
