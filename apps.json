@@ -106,7 +106,7 @@
     "name": "motty",
     "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
     "avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
-    "stars": 4985,
+    "stars": 4987,
     "license": "Apache-2.0",
     "repoUrl": "https://github.com/t8y2/motty",
     "releases": [
@@ -666,7 +666,7 @@
     "name": "rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
-    "stars": 913,
+    "stars": 914,
     "license": "MIT",
     "repoUrl": "https://github.com/rustyardorg/rustyard",
     "releases": [
@@ -1296,7 +1296,7 @@
     "name": "agy-byom",
     "description": "Bring your own model (BYOM/BYOK) to Google Antigravity: OpenRouter, DeepSeek, Anthropic, ChatGPT subscription, Ollama, vLLM in the model picker, Orchestrator/Executor and /swarm. One-command install, local gateway, no app patching. Linux/macOS/Windows.",
     "avatar": "https://avatars.githubusercontent.com/u/296043886?v=4",
-    "stars": 225,
+    "stars": 226,
     "license": "MIT",
     "repoUrl": "https://github.com/minhdevtry/agy-byom",
     "releases": [
@@ -1451,6 +1451,14 @@
     "repoUrl": "https://github.com/JRpersonal/streborn",
     "releases": [
       {
+        "tag": "v1.21.0",
+        "assetName": "STR-Windows.exe",
+        "size": 60896888,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.21.0/STR-Windows.exe"
+      },
+      {
         "tag": "v1.20.5",
         "assetName": "STR-Windows.exe",
         "size": 60482680,
@@ -1505,14 +1513,6 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.19.0/STR-Windows.exe"
-      },
-      {
-        "tag": "v1.18.0",
-        "assetName": "STR-Windows.exe",
-        "size": 58697336,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.18.0/STR-Windows.exe"
       }
     ]
   },
