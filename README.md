@@ -27,20 +27,3 @@
    Verifies the Windows PE (`MZ`) header and architecture (32-bit x86), mounts the executable into a virtual `/data` directory using **CheerpX** (`DataDevice`), and executes it under **Wine** right inside the browser tab.
 4. **Cross-Origin Isolation (`coi-serviceworker.js`):**  
    Enables `SharedArrayBuffer` on GitHub Pages so CheerpX can run client-side without custom server headers.
-
----
-
-## Project Structure
-
-```text
-ConcreteWeb/
-├── index.html                        # Search bar (apps.json), live search fallback, & local dropzone
-├── run.html                          # Dedicated CheerpX + Wine runner tab
-├── coi-serviceworker.js              # Enables SharedArrayBuffer on GitHub Pages
-├── apps.json                         # Verified .exe index (auto-updated by GitHub Actions)
-├── Dockerfile.wine                   # Builds the 32-bit Debian + Wine .ext2 image
-├── scripts/
-│   └── build-index.mjs               # Queries GitHub API & filters for .exe releases
-└── .github/
-    └── workflows/
-        └── update-index.yml          # Daily Action to refresh apps.json
