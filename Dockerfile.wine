@@ -1,0 +1,43 @@
+# 32-bit x86 Debian Bookworm rootfs for CheerpX + WineHQ + Xorg KMS
+# Set WINE_BRANCH=devel for Wine 12.0-rc3 right now, or WINE_BRANCH=stable once Wine 12.0 stable ships.
+FROM --platform=linux/i386 debian:bookworm-slim
+
+ARG WINE_BRANCH=devel
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Install base tools + official WineHQ signing key and repository
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      ca-certificates \
+      curl \
+      gnupg \
+      xserver-xorg-core \
+      xserver-xorg-video-fbdev \
+      xserver-xorg-input-evdev \
+      xinit \
+      openbox \
+      libgl1-mesa-dri \
+      libglx-mesa0 \
+      fonts-dejavu-core \
+    && mkdir -pm755 /etc/apt/keyrings \
+    && curl -fsSL https://dl.winehq.org/wine-builds/winehq.key \
+       | gpg --dearmor -o /etc/apt/keyrings/winehq-archive.key \
+    && curl -fsSL -o /etc/apt/sources.list.d/winehq-bookworm.sources \
+       https://dl.winehq.org/wine-builds/debian/dists/bookworm/winehq-bookworm.sources \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends "winehq-${WINE_BRANCH}" \
+    && apt-get purge -y curl gnupg \
+    && apt-get autoremove -y \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/* /usr/share/doc/* /usr/share/man/* /usr/share/info/*
+
+# Add our edge-to-edge Xorg + Openbox + Wine startup script
+COPY scripts/start-wine-app.sh /usr/local/bin/start-wine-app.sh
+RUN chmod +x /usr/local/bin/start-wine-app.sh
+
+# Pre-create CheerpX mount points and initialize the 32-bit Wine prefix ahead of time
+ENV WINEARCH=win32 \
+    WINEPREFIX=/root/.wine \
+    WINEDEBUG=-all
+RUN mkdir -p /data /root/.wine && wineboot --init || true
+
+CMD ["/bin/bash"]

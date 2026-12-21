@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="color-scheme" content="light dark" />
+  <title>ConcreteWeb</title>
+
+  <!-- Injects COOP/COEP headers on GitHub Pages so SharedArrayBuffer works for CheerpX & Wasm threads -->
+  <script src="./coi-serviceworker.js"></script>
+
+  <!-- js-dos v8 (DOSBox-Wasm) runtime stylesheet & script -->
+  <link rel="stylesheet" href="https://v8.js-dos.com/latest/js-dos.css" />
+  <script defer src="https://v8.js-dos.com/latest/js-dos.js"></script>
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- =======================================================================
+       LAUNCHER VIEW: Centered title, big search bar, dropdown, and Loading...
+       Hidden completely once the .exe window is ready.
+       ======================================================================= -->
+  <main id="launcher" aria-live="polite">
+    <h1 id="brand">ConcreteWeb</h1>
+
+    <!-- Search & Release Selector Shell -->
+    <section id="search-shell" class="search-shell" aria-label="Repository and release selector">
+      <!-- Mode A: Repo Search Input -->
+      <div id="search-bar-wrap" class="bar-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search open-source GitHub repositories..."
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Search GitHub repositories"
+          aria-controls="dropdown"
+          aria-expanded="false"
+        />
+      </div>
+
+      <!-- Mode B: Selected Repository Pill (replaces search input when a repo is picked) -->
+      <div id="selected-repo-bar" class="bar-wrap selected-bar" hidden>
+        <img id="selected-repo-img" class="repo-avatar" alt="" />
+        <span id="selected-repo-name" class="selected-name"></span>
+        <button id="clear-repo-btn" type="button" class="clear-btn" aria-label="Change repository">✕</button>
+      </div>
+
+      <!-- Shared Dropdown Menu: displays Repos in Mode A, Release Versions in Mode B -->
+      <ul id="dropdown" class="dropdown" role="listbox" hidden></ul>
+    </section>
+
+    <!-- Loading View: replaces the search bar while the .exe/.zip loads & boots -->
+    <section id="loading-view" class="loading-view" hidden>
+      <p id="loading-text">Loading…</p>
+    </section>
+
+    <!-- 100% GitHub-Only Fallback Prompt: shown ONLY if CORS blocks direct release fetch
+         and no optional CORS relay is configured in js/config.js -->
+    <section id="cors-fallback" class="cors-fallback" hidden>
+      <p id="fallback-message"></p>
+      <div class="fallback-actions">
+        <a id="fallback-download-link" class="mono-btn" target="_blank" rel="noopener">1. Download Release</a>
+        <label class="mono-btn" for="fallback-file-input">2. Open Downloaded File</label>
+        <input id="fallback-file-input" type="file" accept=".exe,.zip,.com,.bat" hidden />
+        <button id="fallback-back-btn" type="button" class="mono-btn">Back</button>
+      </div>
+    </section>
+
+    <!-- Multi-EXE ZIP Picker: shown ONLY if a ZIP archive contains multiple .exe files -->
+    <section id="exe-picker" class="cors-fallback" hidden>
+      <p>Select executable inside archive:</p>
+      <ul id="exe-picker-list" class="dropdown static-dropdown"></ul>
+      <button id="exe-picker-back-btn" type="button" class="mono-btn">Back</button>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       EDGE-TO-EDGE RUNTIME VIEWPORT
+       Displays ONLY the running .exe window, nothing else, 100vw x 100vh.
+       Exit shortcut: Ctrl+Shift+Escape (or 3-finger tap on touchscreens).
+       ======================================================================= -->
+  <section id="viewport" class="viewport" hidden>
+    <!-- WebGPU accelerated presentation canvas (edge-to-edge) -->
+    <canvas id="gpu-canvas" class="runtime-surface" tabindex="0"></canvas>
+
+    <!-- Offscreen/fallback source canvas fed by CheerpX KMS or v86 -->
+    <canvas id="runtime-canvas" class="runtime-surface" tabindex="0" hidden></canvas>
+
+    <!-- Dedicated container for js-dos (DOSBox-Wasm) -->
+    <div id="dosbox-container" class="runtime-surface" hidden></div>
+
+    <!-- Edge-to-edge monochrome terminal for console-only (CUI) .exe programs -->
+    <pre id="console-surface" class="runtime-surface console-surface" tabindex="0" hidden></pre>
+
+    <!-- Invisible touch virtual-keyboard proxy (keeps viewport 100% UI-free) -->
+    <textarea
+      id="touch-kbd-proxy"
+      class="touch-kbd-proxy"
+      autocomplete="off"
+      autocorrect="off"
+      autocapitalize="off"
+      spellcheck="false"
+      aria-hidden="true"
+    ></textarea>
+  </section>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

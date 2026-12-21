@@ -1,0 +1,80 @@
+name: Build Wine Runtime & Deploy ConcreteWeb to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+    inputs:
+      wine_branch:
+        description: "WineHQ branch (devel = Wine 12 RC now, stable = Wine 11 -> 12 stable)"
+        required: false
+        default: "devel"
+        type: choice
+        options:
+          - devel
+          - stable
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable QEMU & Docker Buildx for linux/i386 Wine rootfs
+        uses: docker/setup-qemu-action@v3
+        with:
+          platforms: i386
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Build 32-bit Wine rootfs and pack wine-i386.ext2
+        env:
+          WINE_BRANCH: ${{ inputs.wine_branch || 'devel' }}
+        run: |
+          docker buildx build \
+            --platform linux/i386 \
+            --build-arg WINE_BRANCH="${WINE_BRANCH}" \
+            -f Dockerfile.wine \
+            -t concreteweb-wine:i386 \
+            --load .
+
+          mkdir -p /tmp/rootfs
+          CONTAINER_ID=$(docker create --platform linux/i386 concreteweb-wine:i386)
+          docker export "$CONTAINER_ID" | sudo tar -xf - -C /tmp/rootfs
+          docker rm "$CONTAINER_ID"
+
+          # Calculate exact rootfs size + 96 MB headroom so it fits comfortably under Pages' 1 GB artifact cap
+          USED_MB=$(sudo du -sm /tmp/rootfs | awk '{print $1}')
+          IMG_MB=$((USED_MB + 96))
+          echo "Packing wine-i386.ext2 (${IMG_MB} MB)..."
+
+          truncate -s "${IMG_MB}M" wine-i386.ext2
+          sudo mke2fs -t ext2 -b 4096 -d /tmp/rootfs -F wine-i386.ext2
+          sudo chown "$USER:$USER" wine-i386.ext2
+
+      - name: Assemble GitHub Pages artifact (_site)
+        run: |
+          mkdir -p _site
+          cp index.html styles.css coi-serviceworker.js apps.json wine-i386.ext2 _site/
+          cp -r js _site/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
