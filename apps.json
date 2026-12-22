@@ -756,6 +756,81 @@
     ]
   },
   {
+    "repo": "kivio-app/kivio",
+    "name": "kivio",
+    "description": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.",
+    "avatar": "https://avatars.githubusercontent.com/u/365882819?v=4",
+    "stars": 693,
+    "license": "MIT",
+    "repoUrl": "https://github.com/kivio-app/kivio",
+    "releases": [
+      {
+        "tag": "v4.0.9",
+        "assetName": "Kivio.Desktop_4.0.9_x64-setup.exe",
+        "size": 30769821,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.9/Kivio.Desktop_4.0.9_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.8",
+        "assetName": "Kivio.Desktop_4.0.8_x64-setup.exe",
+        "size": 30360614,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.8/Kivio.Desktop_4.0.8_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.7",
+        "assetName": "Kivio.Desktop_4.0.7_x64-setup.exe",
+        "size": 27893836,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.7/Kivio.Desktop_4.0.7_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.6",
+        "assetName": "Kivio.Desktop_4.0.6_x64-setup.exe",
+        "size": 25630579,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.6/Kivio.Desktop_4.0.6_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.5",
+        "assetName": "Kivio.Desktop_4.0.5_x64-setup.exe",
+        "size": 27115777,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.5/Kivio.Desktop_4.0.5_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.4",
+        "assetName": "Kivio.Desktop_4.0.4_x64-setup.exe",
+        "size": 25330461,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.4/Kivio.Desktop_4.0.4_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.3",
+        "assetName": "Kivio.Desktop_4.0.3_x64-setup.exe",
+        "size": 25186210,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.3/Kivio.Desktop_4.0.3_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.2",
+        "assetName": "Kivio.Desktop_4.0.2_x64-setup.exe",
+        "size": 25239116,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/kivio-app/kivio/releases/download/v4.0.2/Kivio.Desktop_4.0.2_x64-setup.exe"
+      }
+    ]
+  },
+  {
     "repo": "cristianoliveira/ergo",
     "name": "ergo",
     "description": "The management of multiple apps running over different ports made easy",
@@ -819,6 +894,156 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/cristianoliveira/ergo/releases/download/v0.2.3/ergo.exe"
+      }
+    ]
+  },
+  {
+    "repo": "yicheng47/runner",
+    "name": "runner",
+    "description": "Where terminal agents work together. Claude Code, Codex, Copilot CLI and pi on the same task, in one mission, each keeping its own TUI in a real terminal.",
+    "avatar": "https://avatars.githubusercontent.com/u/84785168?v=4",
+    "stars": 648,
+    "license": "MIT",
+    "repoUrl": "https://github.com/yicheng47/runner",
+    "releases": [
+      {
+        "tag": "nightly",
+        "assetName": "Runner-Setup-nightly.50ee630.20261221.1413-x64.exe",
+        "size": 32901608,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/nightly/Runner-Setup-nightly.50ee630.20261221.1413-x64.exe"
+      },
+      {
+        "tag": "v0.22.2",
+        "assetName": "Runner-Setup-0.22.2.20261221.0157-x64.exe",
+        "size": 32900392,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/v0.22.2/Runner-Setup-0.22.2.20261221.0157-x64.exe"
+      },
+      {
+        "tag": "v0.22.1",
+        "assetName": "Runner-Setup-0.22.1.20261216.1414-x64.exe",
+        "size": 31130104,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/v0.22.1/Runner-Setup-0.22.1.20261216.1414-x64.exe"
+      },
+      {
+        "tag": "v0.22.0",
+        "assetName": "Runner-Setup-0.22.0.20261215.0825-x64.exe",
+        "size": 31104984,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/v0.22.0/Runner-Setup-0.22.0.20261215.0825-x64.exe"
+      },
+      {
+        "tag": "preview-nightly",
+        "assetName": "Runner-Setup-preview-nightly.4a85b8b.20261213.1015-x64.exe",
+        "size": 31239768,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/preview-nightly/Runner-Setup-preview-nightly.4a85b8b.20261213.1015-x64.exe"
+      },
+      {
+        "tag": "v0.21.4",
+        "assetName": "Runner-Setup-0.21.4.20261212.1029-x64.exe",
+        "size": 30552056,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/v0.21.4/Runner-Setup-0.21.4.20261212.1029-x64.exe"
+      },
+      {
+        "tag": "v0.21.3",
+        "assetName": "Runner-Setup-0.21.3.20261210.0446-x64.exe",
+        "size": 29462336,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/v0.21.3/Runner-Setup-0.21.3.20261210.0446-x64.exe"
+      },
+      {
+        "tag": "v0.21.2",
+        "assetName": "Runner-Setup-0.21.2.20261207.0159-x64.exe",
+        "size": 29182688,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/yicheng47/runner/releases/download/v0.21.2/Runner-Setup-0.21.2.20261207.0159-x64.exe"
+      }
+    ]
+  },
+  {
+    "repo": "Ruszero01/clippi",
+    "name": "clippi",
+    "description": "轻量化剪贴板管理工具，使用 Rust + GPUI 构建 | Lightweight clipboard manager built with Rust and GPUI.",
+    "avatar": "https://avatars.githubusercontent.com/u/160822713?v=4",
+    "stars": 478,
+    "license": "MIT",
+    "repoUrl": "https://github.com/Ruszero01/clippi",
+    "releases": [
+      {
+        "tag": "v0.5.6",
+        "assetName": "Clippi_0.5.6_x64-setup.exe",
+        "size": 8816924,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.5.6/Clippi_0.5.6_x64-setup.exe"
+      },
+      {
+        "tag": "v0.5.5",
+        "assetName": "Clippi_0.5.5_x64-setup.exe",
+        "size": 8811920,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.5.5/Clippi_0.5.5_x64-setup.exe"
+      },
+      {
+        "tag": "v0.5.4",
+        "assetName": "Clippi_0.5.4_x64-setup.exe",
+        "size": 8774669,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.5.4/Clippi_0.5.4_x64-setup.exe"
+      },
+      {
+        "tag": "v0.5.3",
+        "assetName": "Clippi_0.5.3_x64-setup.exe",
+        "size": 8735883,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.5.3/Clippi_0.5.3_x64-setup.exe"
+      },
+      {
+        "tag": "v0.5.2",
+        "assetName": "Clippi_0.5.2_x64-setup.exe",
+        "size": 8704952,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.5.2/Clippi_0.5.2_x64-setup.exe"
+      },
+      {
+        "tag": "v0.5.1",
+        "assetName": "Clippi_0.5.1_x64-setup.exe",
+        "size": 8317658,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.5.1/Clippi_0.5.1_x64-setup.exe"
+      },
+      {
+        "tag": "v0.5.0",
+        "assetName": "Clippi_0.5.0_x64-setup.exe",
+        "size": 8304242,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.5.0/Clippi_0.5.0_x64-setup.exe"
+      },
+      {
+        "tag": "v0.4.9",
+        "assetName": "Clippi_0.4.9_x64-setup.exe",
+        "size": 8179396,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Ruszero01/clippi/releases/download/v0.4.9/Clippi_0.4.9_x64-setup.exe"
       }
     ]
   },
@@ -894,6 +1119,325 @@
         "isZip": false,
         "archHint": "x64",
         "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.10.0/sshyard-setup-1.10.0-amd64.exe"
+      }
+    ]
+  },
+  {
+    "repo": "jordond/dfdu",
+    "name": "dfdu",
+    "description": "A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations.",
+    "avatar": "https://avatars.githubusercontent.com/u/528792?v=4",
+    "stars": 410,
+    "license": "MIT",
+    "repoUrl": "https://github.com/jordond/dfdu",
+    "releases": [
+      {
+        "tag": "v0.6.4",
+        "assetName": "dfdu-gui-x86_64-pc-windows-msvc-setup.exe",
+        "size": 10312716,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.6.4/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      },
+      {
+        "tag": "v0.6.3",
+        "assetName": "dfdu-gui-x86_64-pc-windows-msvc-setup.exe",
+        "size": 10103326,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.6.3/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      },
+      {
+        "tag": "v0.6.1",
+        "assetName": "dfdu-gui-x86_64-pc-windows-msvc-setup.exe",
+        "size": 10098311,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.6.1/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      },
+      {
+        "tag": "v0.6.0",
+        "assetName": "dfdu-gui-x86_64-pc-windows-msvc-setup.exe",
+        "size": 10087892,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.6.0/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      },
+      {
+        "tag": "v0.5.2",
+        "assetName": "dfdu-gui-x86_64-pc-windows-msvc-setup.exe",
+        "size": 10079008,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.5.2/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      },
+      {
+        "tag": "v0.5.1",
+        "assetName": "dfdu-gui-x86_64-pc-windows-msvc-setup.exe",
+        "size": 10073666,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.5.1/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      },
+      {
+        "tag": "v0.5.0",
+        "assetName": "dfdu-gui-x86_64-pc-windows-msvc-setup.exe",
+        "size": 10073895,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.5.0/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      }
+    ]
+  },
+  {
+    "repo": "unixwin/niubash",
+    "name": "niubash",
+    "description": "AI-native bash for humans and AI agents: real bash syntax, real Unix commands (winuxcmd), real git via niu-git. Native Windows/Linux/Android/macOS/harmony - no WSL, no MSYS, no fork().",
+    "avatar": "https://avatars.githubusercontent.com/u/292547197?v=4",
+    "stars": 386,
+    "license": "MIT",
+    "repoUrl": "https://github.com/unixwin/niubash",
+    "releases": [
+      {
+        "tag": "v1.5.8",
+        "assetName": "niubash-v1.5.8-win-arm64-setup.exe",
+        "size": 9626120,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.8/niubash-v1.5.8-win-arm64-setup.exe"
+      },
+      {
+        "tag": "v1.5.7",
+        "assetName": "niubash-v1.5.7-win-arm64-setup.exe",
+        "size": 9555832,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.7/niubash-v1.5.7-win-arm64-setup.exe"
+      },
+      {
+        "tag": "v1.5.6",
+        "assetName": "niubash-v1.5.6-win-arm64-setup.exe",
+        "size": 9550680,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.6/niubash-v1.5.6-win-arm64-setup.exe"
+      },
+      {
+        "tag": "v1.5.5",
+        "assetName": "niubash-v1.5.5-win-arm64-setup.exe",
+        "size": 9521656,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.5/niubash-v1.5.5-win-arm64-setup.exe"
+      },
+      {
+        "tag": "v1.5.4",
+        "assetName": "niubash-v1.5.4-win-arm64-setup.exe",
+        "size": 9304208,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.4/niubash-v1.5.4-win-arm64-setup.exe"
+      },
+      {
+        "tag": "v1.5.3",
+        "assetName": "niubash-v1.5.3-win-arm64-setup.exe",
+        "size": 9255456,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.3/niubash-v1.5.3-win-arm64-setup.exe"
+      },
+      {
+        "tag": "v1.5.2",
+        "assetName": "niubash-v1.5.2-win-arm64-setup.exe",
+        "size": 9198416,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.2/niubash-v1.5.2-win-arm64-setup.exe"
+      },
+      {
+        "tag": "v1.5.1",
+        "assetName": "niubash-v1.5.1-win-arm64-setup.exe",
+        "size": 9153784,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/unixwin/niubash/releases/download/v1.5.1/niubash-v1.5.1-win-arm64-setup.exe"
+      }
+    ]
+  },
+  {
+    "repo": "timwuhaotian/the-pair",
+    "name": "the-pair",
+    "description": "Open-source AI pair programming desktop app: a read-only Mentor and an Executor agent cross-check each other's code to catch AI mistakes before they land. Bring any model — Claude, GPT, Gemini, Kimi, GLM, Qwen or local Ollama. No agent CLI needed. macOS / Windows / Linux.",
+    "avatar": "https://avatars.githubusercontent.com/u/1982947?v=4",
+    "stars": 379,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/timwuhaotian/the-pair",
+    "releases": [
+      {
+        "tag": "v3.0.6",
+        "assetName": "the-pair-3.0.6-setup.exe",
+        "size": 6436275,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v3.0.6/the-pair-3.0.6-setup.exe"
+      },
+      {
+        "tag": "v3.0.5",
+        "assetName": "the-pair-3.0.5-setup.exe",
+        "size": 6425445,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v3.0.5/the-pair-3.0.5-setup.exe"
+      },
+      {
+        "tag": "v3.0.4",
+        "assetName": "the-pair-3.0.4-setup.exe",
+        "size": 6428456,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v3.0.4/the-pair-3.0.4-setup.exe"
+      },
+      {
+        "tag": "v3.0.3",
+        "assetName": "the-pair-3.0.3-setup.exe",
+        "size": 6403126,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v3.0.3/the-pair-3.0.3-setup.exe"
+      },
+      {
+        "tag": "v3.0.1",
+        "assetName": "the-pair-3.0.1-setup.exe",
+        "size": 6397587,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v3.0.1/the-pair-3.0.1-setup.exe"
+      },
+      {
+        "tag": "v3.0.0",
+        "assetName": "the-pair-3.0.0-setup.exe",
+        "size": 6394313,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v3.0.0/the-pair-3.0.0-setup.exe"
+      },
+      {
+        "tag": "v2.14.1",
+        "assetName": "the-pair-2.14.1-setup.exe",
+        "size": 5464213,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v2.14.1/the-pair-2.14.1-setup.exe"
+      },
+      {
+        "tag": "v2.14.0",
+        "assetName": "the-pair-2.14.0-setup.exe",
+        "size": 5459940,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/timwuhaotian/the-pair/releases/download/v2.14.0/the-pair-2.14.0-setup.exe"
+      }
+    ]
+  },
+  {
+    "repo": "ergrelet/resym",
+    "name": "resym",
+    "description": "Cross-platform tool that allows browsing and extracting C and C++ type declarations from PDB files.",
+    "avatar": "https://avatars.githubusercontent.com/u/7239307?v=4",
+    "stars": 378,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/ergrelet/resym",
+    "releases": [
+      {
+        "tag": "v0.4.0",
+        "assetName": "resym-aarch64-pc-windows-msvc.exe",
+        "size": 9112064,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/ergrelet/resym/releases/download/v0.4.0/resym-aarch64-pc-windows-msvc.exe"
+      },
+      {
+        "tag": "v0.3.0",
+        "assetName": "resym-aarch64-pc-windows-msvc.exe",
+        "size": 6380032,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/ergrelet/resym/releases/download/v0.3.0/resym-aarch64-pc-windows-msvc.exe"
+      }
+    ]
+  },
+  {
+    "repo": "Michael-OvO/TokenMonitor",
+    "name": "TokenMonitor",
+    "description": "Local-first desktop tray app to track AI coding token usage and cost for Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, Kimi Code and Antigravity. Live spend, burn rate, rate limits and usage history on macOS, Windows and Linux. Built with Tauri, Rust and Svelte.",
+    "avatar": "https://avatars.githubusercontent.com/u/85395001?v=4",
+    "stars": 358,
+    "license": "GPL-3.0",
+    "repoUrl": "https://github.com/Michael-OvO/TokenMonitor",
+    "releases": [
+      {
+        "tag": "v0.25.0",
+        "assetName": "TokenMonitor_0.25.0_x64-setup.exe",
+        "size": 6479494,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.25.0/TokenMonitor_0.25.0_x64-setup.exe"
+      },
+      {
+        "tag": "v0.24.0",
+        "assetName": "TokenMonitor_0.24.0_x64-setup.exe",
+        "size": 6443182,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.24.0/TokenMonitor_0.24.0_x64-setup.exe"
+      },
+      {
+        "tag": "v0.23.0",
+        "assetName": "TokenMonitor_0.23.0_x64-setup.exe",
+        "size": 6320694,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.23.0/TokenMonitor_0.23.0_x64-setup.exe"
+      },
+      {
+        "tag": "v0.22.0",
+        "assetName": "TokenMonitor_0.22.0_x64-setup.exe",
+        "size": 6260083,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.22.0/TokenMonitor_0.22.0_x64-setup.exe"
+      },
+      {
+        "tag": "v0.21.0",
+        "assetName": "TokenMonitor_0.21.0_x64-setup.exe",
+        "size": 6209140,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.21.0/TokenMonitor_0.21.0_x64-setup.exe"
+      },
+      {
+        "tag": "v0.20.1",
+        "assetName": "TokenMonitor_0.20.1_x64-setup.exe",
+        "size": 5325376,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.20.1/TokenMonitor_0.20.1_x64-setup.exe"
+      },
+      {
+        "tag": "v0.20.0",
+        "assetName": "TokenMonitor_0.20.0_x64-setup.exe",
+        "size": 5329328,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.20.0/TokenMonitor_0.20.0_x64-setup.exe"
+      },
+      {
+        "tag": "v0.19.2",
+        "assetName": "TokenMonitor_0.19.2_x64-setup.exe",
+        "size": 5341210,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Michael-OvO/TokenMonitor/releases/download/v0.19.2/TokenMonitor_0.19.2_x64-setup.exe"
       }
     ]
   },
@@ -1044,6 +1588,81 @@
         "isZip": false,
         "archHint": "x64",
         "downloadUrl": "https://github.com/Licoy/Quosparr/releases/download/v1.13.0/Quosparr.Setup.1.13.0.amd64.exe"
+      }
+    ]
+  },
+  {
+    "repo": "DevYukine/rom-converto",
+    "name": "rom-converto",
+    "description": "The All-in-one batch ROM converter and ROM library organizer for Windows, macOS, and Linux. Desktop app + CLI for CHD, RVZ, and more.",
+    "avatar": "https://avatars.githubusercontent.com/u/20647088?v=4",
+    "stars": 343,
+    "license": "MIT",
+    "repoUrl": "https://github.com/DevYukine/rom-converto",
+    "releases": [
+      {
+        "tag": "v0.28.0",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 34085888,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.28.0/rom-converto-cli-windows-x64.exe"
+      },
+      {
+        "tag": "v0.27.0",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 33251840,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.27.0/rom-converto-cli-windows-x64.exe"
+      },
+      {
+        "tag": "v0.26.0",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 32956416,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.26.0/rom-converto-cli-windows-x64.exe"
+      },
+      {
+        "tag": "v0.25.0",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 29138944,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.25.0/rom-converto-cli-windows-x64.exe"
+      },
+      {
+        "tag": "v0.24.0",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 27687424,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.24.0/rom-converto-cli-windows-x64.exe"
+      },
+      {
+        "tag": "v0.23.2",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 26396672,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.23.2/rom-converto-cli-windows-x64.exe"
+      },
+      {
+        "tag": "v0.23.1",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 26380800,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.23.1/rom-converto-cli-windows-x64.exe"
+      },
+      {
+        "tag": "v0.23.0",
+        "assetName": "rom-converto-cli-windows-x64.exe",
+        "size": 26195968,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/DevYukine/rom-converto/releases/download/v0.23.0/rom-converto-cli-windows-x64.exe"
       }
     ]
   },
@@ -1213,6 +1832,33 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/DaxEleven/Rule34.xxx-Downloader/releases/download/1.1.0/R34Downloader.exe"
+      }
+    ]
+  },
+  {
+    "repo": "xyproto/tinyhat",
+    "name": "tinyhat",
+    "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
+    "avatar": "https://avatars.githubusercontent.com/u/52813?v=4",
+    "stars": 237,
+    "license": "BSD-3-Clause",
+    "repoUrl": "https://github.com/xyproto/tinyhat",
+    "releases": [
+      {
+        "tag": "v1.0.6",
+        "assetName": "tinyhat-1.0.6.exe",
+        "size": 507838464,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/xyproto/tinyhat/releases/download/v1.0.6/tinyhat-1.0.6.exe"
+      },
+      {
+        "tag": "v1.0.5",
+        "assetName": "tinyhat-1.0.5.exe",
+        "size": 483849728,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/xyproto/tinyhat/releases/download/v1.0.5/tinyhat-1.0.5.exe"
       }
     ]
   },
@@ -1714,6 +2360,25 @@
         "isZip": false,
         "archHint": "x64",
         "downloadUrl": "https://github.com/echoVic/cleanzo/releases/download/v0.5.2/cleanzo-setup-0.5.2-amd64.exe"
+      }
+    ]
+  },
+  {
+    "repo": "neuviemeporte/f15se2-re",
+    "name": "f15se2-re",
+    "description": "Reconstructed source code for the Microprose game F-15 Strike Eagle 2 for MS-DOS",
+    "avatar": "https://avatars.githubusercontent.com/u/18215872?v=4",
+    "stars": 151,
+    "license": "MIT",
+    "repoUrl": "https://github.com/neuviemeporte/f15se2-re",
+    "releases": [
+      {
+        "tag": "v0.9.0",
+        "assetName": "egame.exe",
+        "size": 175067,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/neuviemeporte/f15se2-re/releases/download/v0.9.0/egame.exe"
       }
     ]
   },
