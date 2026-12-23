@@ -1742,6 +1742,25 @@
     ]
   },
   {
+    "repo": "psmux/pstop",
+    "name": "pstop",
+    "description": "htop for Windows . TUI system monitor with per-core CPU bars, memory/swap/network, tree view, process kill, 7 color schemes, mouse support. cargo install pstop",
+    "avatar": "https://avatars.githubusercontent.com/u/52248669?v=4",
+    "stars": 287,
+    "license": "MIT",
+    "repoUrl": "https://github.com/psmux/pstop",
+    "releases": [
+      {
+        "tag": "v0.5.0",
+        "assetName": "htop.exe",
+        "size": 214528,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/psmux/pstop/releases/download/v0.5.0/htop.exe"
+      }
+    ]
+  },
+  {
     "repo": "HaujetZhao/IME-Indicator",
     "name": "IME-Indicator",
     "description": "Windows 输入法状态指示器：光标/鼠标旁一个小色点，显示中/英/日/韩及任意语言与 CapsLock，进输入框自动切换。Rust 单文件 exe。 | Lightweight Windows 10/11 IME & Caps Lock indicator — one dot at the caret/mouse, per-app auto-switch, portable single exe.",
@@ -1836,6 +1855,81 @@
     ]
   },
   {
+    "repo": "jumpserver/client",
+    "name": "client",
+    "description": "JumpServer Client, support macOS, Windows, Linux. Developed by Tauri",
+    "avatar": "https://avatars.githubusercontent.com/u/6006570?v=4",
+    "stars": 255,
+    "license": "GPL-3.0",
+    "repoUrl": "https://github.com/jumpserver/client",
+    "releases": [
+      {
+        "tag": "v4.2.0",
+        "assetName": "JumpServerClient_4.2.0_x64-setup.exe",
+        "size": 37071980,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.2.0/JumpServerClient_4.2.0_x64-setup.exe"
+      },
+      {
+        "tag": "v4.1.4",
+        "assetName": "OSMClient-4.1.4-windows-amd64.exe",
+        "size": 11862653,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.1.4/OSMClient-4.1.4-windows-amd64.exe"
+      },
+      {
+        "tag": "v4.1.9",
+        "assetName": "JumpServerClient_4.1.9_x64-setup.exe",
+        "size": 37104308,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.1.9/JumpServerClient_4.1.9_x64-setup.exe"
+      },
+      {
+        "tag": "v4.1.8",
+        "assetName": "JumpServerClient_4.1.8_x64-setup.exe",
+        "size": 37091846,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.1.8/JumpServerClient_4.1.8_x64-setup.exe"
+      },
+      {
+        "tag": "v4.1.7",
+        "assetName": "JumpServerClient_4.1.7_x64-setup.exe",
+        "size": 37077747,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.1.7/JumpServerClient_4.1.7_x64-setup.exe"
+      },
+      {
+        "tag": "v4.1.6",
+        "assetName": "JumpServerClient_4.1.6_x64-setup.exe",
+        "size": 37023280,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.1.6/JumpServerClient_4.1.6_x64-setup.exe"
+      },
+      {
+        "tag": "v4.1.5",
+        "assetName": "JumpServerClient_4.1.5_x64-setup.exe",
+        "size": 36753120,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.1.5/JumpServerClient_4.1.5_x64-setup.exe"
+      },
+      {
+        "tag": "v4.1.3",
+        "assetName": "OSMClient_4.1.3_x64-setup.exe",
+        "size": 12102720,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jumpserver/client/releases/download/v4.1.3/OSMClient_4.1.3_x64-setup.exe"
+      }
+    ]
+  },
+  {
     "repo": "xyproto/tinyhat",
     "name": "tinyhat",
     "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
@@ -1859,6 +1953,81 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/xyproto/tinyhat/releases/download/v1.0.5/tinyhat-1.0.5.exe"
+      }
+    ]
+  },
+  {
+    "repo": "tsuyoshi-otake/disk-manage",
+    "name": "disk-manage",
+    "description": "Windows 用ディスク CLI: パーティションをデータごとスライド (partmove) / 稼働中システムディスクを別 SSD へ複製 (ssdclone)。Rust、TLA+ 検証つき",
+    "avatar": "https://avatars.githubusercontent.com/u/167153320?v=4",
+    "stars": 236,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/tsuyoshi-otake/disk-manage",
+    "releases": [
+      {
+        "tag": "v0.6.6",
+        "assetName": "disk-manage-v0.6.6-setup.exe",
+        "size": 5976343,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.6.6/disk-manage-v0.6.6-setup.exe"
+      },
+      {
+        "tag": "v0.6.4",
+        "assetName": "disk-manage-v0.6.4-setup.exe",
+        "size": 5915781,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.6.4/disk-manage-v0.6.4-setup.exe"
+      },
+      {
+        "tag": "v0.6.3",
+        "assetName": "disk-manage-v0.6.3-setup.exe",
+        "size": 5871494,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.6.3/disk-manage-v0.6.3-setup.exe"
+      },
+      {
+        "tag": "v0.6.2",
+        "assetName": "disk-manage-v0.6.2-setup.exe",
+        "size": 5871071,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.6.2/disk-manage-v0.6.2-setup.exe"
+      },
+      {
+        "tag": "v0.6.1",
+        "assetName": "disk-manage-v0.6.1-setup.exe",
+        "size": 5524159,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.6.1/disk-manage-v0.6.1-setup.exe"
+      },
+      {
+        "tag": "v0.6.0",
+        "assetName": "disk-manage-v0.6.0-setup.exe",
+        "size": 5477369,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.6.0/disk-manage-v0.6.0-setup.exe"
+      },
+      {
+        "tag": "v0.5.0",
+        "assetName": "disk-manage-v0.5.0-setup.exe",
+        "size": 5446720,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.5.0/disk-manage-v0.5.0-setup.exe"
+      },
+      {
+        "tag": "v0.4.0",
+        "assetName": "disk-manage-v0.4.0-setup.exe",
+        "size": 4895317,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/tsuyoshi-otake/disk-manage/releases/download/v0.4.0/disk-manage-v0.4.0-setup.exe"
       }
     ]
   },
@@ -2013,6 +2182,132 @@
     ]
   },
   {
+    "repo": "novus-package-manager/novus",
+    "name": "novus",
+    "description": "A blazingly fast and efficient package manager for windows.",
+    "avatar": "https://avatars.githubusercontent.com/u/83564129?v=4",
+    "stars": 212,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/novus-package-manager/novus",
+    "releases": [
+      {
+        "tag": "v1.1.3",
+        "assetName": "Novus.v1.1.3.Alpha.Setup.exe",
+        "size": 3045137,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/novus-package-manager/novus/releases/download/v1.1.3/Novus.v1.1.3.Alpha.Setup.exe"
+      },
+      {
+        "tag": "v1.1.2",
+        "assetName": "Novus.v1.1.2.Alpha.Setup.exe",
+        "size": 3043561,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/novus-package-manager/novus/releases/download/v1.1.2/Novus.v1.1.2.Alpha.Setup.exe"
+      },
+      {
+        "tag": "v1.1.1",
+        "assetName": "Novus.v1.1.1.Alpha.Setup.exe",
+        "size": 3030917,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/novus-package-manager/novus/releases/download/v1.1.1/Novus.v1.1.1.Alpha.Setup.exe"
+      },
+      {
+        "tag": "v1.1.0",
+        "assetName": "Novus.v1.1.0.Alpha.Setup.exe",
+        "size": 3029439,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/novus-package-manager/novus/releases/download/v1.1.0/Novus.v1.1.0.Alpha.Setup.exe"
+      },
+      {
+        "tag": "v1.0.0",
+        "assetName": "Novus.v1.0.0.Setup.exe",
+        "size": 2948742,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/novus-package-manager/novus/releases/download/v1.0.0/Novus.v1.0.0.Setup.exe"
+      }
+    ]
+  },
+  {
+    "repo": "Nuitfanee/ClickSyncMouseTester",
+    "name": "ClickSyncMouseTester",
+    "description": "Windows mouse tester and polling rate tester with Raw Input capture, interactive charts, sensor performance analysis, DPI sensitivity matching, and angle calibration. Compare mice and recordings; test mouse buttons, double clicks, scroll wheels, and keyboard keys. Built in Rust.",
+    "avatar": "https://avatars.githubusercontent.com/u/226429132?v=4",
+    "stars": 208,
+    "license": "MIT",
+    "repoUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester",
+    "releases": [
+      {
+        "tag": "v0.9.1",
+        "assetName": "ClickSyncMouseTester-v0.9.1-win-x64.exe",
+        "size": 14124032,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.9.1/ClickSyncMouseTester-v0.9.1-win-x64.exe"
+      },
+      {
+        "tag": "v0.9.0",
+        "assetName": "ClickSyncMouseTester-v0.9.0-win-x64.exe",
+        "size": 14122496,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.9.0/ClickSyncMouseTester-v0.9.0-win-x64.exe"
+      },
+      {
+        "tag": "v0.8.2",
+        "assetName": "ClickSyncMouseTester-v0.8.2-win-x64.exe",
+        "size": 13466624,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.8.2/ClickSyncMouseTester-v0.8.2-win-x64.exe"
+      },
+      {
+        "tag": "v0.8.1",
+        "assetName": "ClickSyncMouseTester-v0.8.1-win-x64.exe",
+        "size": 17236992,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.8.1/ClickSyncMouseTester-v0.8.1-win-x64.exe"
+      },
+      {
+        "tag": "v0.8.0",
+        "assetName": "ClickSyncMouseTester-v0.8.0-win-x64.exe",
+        "size": 17092096,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.8.0/ClickSyncMouseTester-v0.8.0-win-x64.exe"
+      },
+      {
+        "tag": "v0.7.0",
+        "assetName": "ClickSyncMouseTester-v0.7.0-win-x64-requires-dotnet10.exe",
+        "size": 4213854,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.7.0/ClickSyncMouseTester-v0.7.0-win-x64-requires-dotnet10.exe"
+      },
+      {
+        "tag": "v0.6.1",
+        "assetName": "ClickSyncMouseTester-v0.6.1-win-x64-requires-dotnet10.exe",
+        "size": 4181086,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.6.1/ClickSyncMouseTester-v0.6.1-win-x64-requires-dotnet10.exe"
+      },
+      {
+        "tag": "v0.6.0",
+        "assetName": "ClickSyncMouseTester-v0.6.0-win-x64-requires-dotnet10.exe",
+        "size": 3992670,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Nuitfanee/ClickSyncMouseTester/releases/download/v0.6.0/ClickSyncMouseTester-v0.6.0-win-x64-requires-dotnet10.exe"
+      }
+    ]
+  },
+  {
     "repo": "1dustindavis/gorilla",
     "name": "gorilla",
     "description": "Munki-like Windows App Management",
@@ -2159,6 +2454,156 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.19.0/STR-Windows.exe"
+      }
+    ]
+  },
+  {
+    "repo": "chanderlud/giga-grabber",
+    "name": "giga-grabber",
+    "description": "A very fast and relatively stable Mega downloader",
+    "avatar": "https://avatars.githubusercontent.com/u/109788326?v=4",
+    "stars": 184,
+    "license": "MIT",
+    "repoUrl": "https://github.com/chanderlud/giga-grabber",
+    "releases": [
+      {
+        "tag": "v1.4.3",
+        "assetName": "giga-grabber-1.4.3-windows-standalone-aarch64.exe",
+        "size": 17256448,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.4.3/giga-grabber-1.4.3-windows-standalone-aarch64.exe"
+      },
+      {
+        "tag": "v1.4.2",
+        "assetName": "giga-grabber-1.4.2-windows-standalone-x86_64.exe",
+        "size": 19833856,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.4.2/giga-grabber-1.4.2-windows-standalone-x86_64.exe"
+      },
+      {
+        "tag": "v1.4.1",
+        "assetName": "giga-grabber-1.4.1-windows-standalone-x86_64.exe",
+        "size": 19833856,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.4.1/giga-grabber-1.4.1-windows-standalone-x86_64.exe"
+      },
+      {
+        "tag": "v1.4.0",
+        "assetName": "giga-grabber-1.4.0-windows-standalone-x86_64.exe",
+        "size": 19830784,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.4.0/giga-grabber-1.4.0-windows-standalone-x86_64.exe"
+      },
+      {
+        "tag": "v1.3.7",
+        "assetName": "giga-grabber-1.3.7-windows-standalone-x86_64.exe",
+        "size": 19505152,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.3.7/giga-grabber-1.3.7-windows-standalone-x86_64.exe"
+      },
+      {
+        "tag": "v1.3.6",
+        "assetName": "giga-grabber-1.3.6-windows-standalone-x86_64.exe",
+        "size": 19468288,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.3.6/giga-grabber-1.3.6-windows-standalone-x86_64.exe"
+      },
+      {
+        "tag": "v1.3.5",
+        "assetName": "giga-grabber-1.3.5-windows-standalone-x86_64.exe",
+        "size": 19314176,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.3.5/giga-grabber-1.3.5-windows-standalone-x86_64.exe"
+      },
+      {
+        "tag": "v1.3.4",
+        "assetName": "giga-grabber-1.3.4-windows-standalone-x86_64.exe",
+        "size": 19350528,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chanderlud/giga-grabber/releases/download/v1.3.4/giga-grabber-1.3.4-windows-standalone-x86_64.exe"
+      }
+    ]
+  },
+  {
+    "repo": "redpersongpt/OpCore-OneClick",
+    "name": "OpCore-OneClick",
+    "description": "Hackintosh your laptop/pc with Open Core if compatible",
+    "avatar": "https://avatars.githubusercontent.com/u/195727128?v=4",
+    "stars": 182,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/redpersongpt/OpCore-OneClick",
+    "releases": [
+      {
+        "tag": "v6.2.0",
+        "assetName": "OpCore-OneClick_6.2.0_x64-setup.exe",
+        "size": 4160516,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v6.2.0/OpCore-OneClick_6.2.0_x64-setup.exe"
+      },
+      {
+        "tag": "v6.1.1",
+        "assetName": "OpCore-OneClick_6.1.1_x64-setup.exe",
+        "size": 4106404,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v6.1.1/OpCore-OneClick_6.1.1_x64-setup.exe"
+      },
+      {
+        "tag": "v6.1.0",
+        "assetName": "OpCore-OneClick_6.1.0_x64-setup.exe",
+        "size": 4106994,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v6.1.0/OpCore-OneClick_6.1.0_x64-setup.exe"
+      },
+      {
+        "tag": "v6.0.0",
+        "assetName": "OpCore-OneClick_6.0.0_x64-setup.exe",
+        "size": 4034221,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v6.0.0/OpCore-OneClick_6.0.0_x64-setup.exe"
+      },
+      {
+        "tag": "v5.0.0",
+        "assetName": "OpCore-OneClick_5.0.0_x64-setup.exe",
+        "size": 3077595,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v5.0.0/OpCore-OneClick_5.0.0_x64-setup.exe"
+      },
+      {
+        "tag": "v4.0.0",
+        "assetName": "OpCore-OneClick_4.0.0_x64-setup.exe",
+        "size": 3042413,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v4.0.0/OpCore-OneClick_4.0.0_x64-setup.exe"
+      },
+      {
+        "tag": "v3.2.8",
+        "assetName": "OpCore-OneClick.Setup.3.2.8.exe",
+        "size": 124831583,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v3.2.8/OpCore-OneClick.Setup.3.2.8.exe"
+      },
+      {
+        "tag": "v3.2.7",
+        "assetName": "OpCore-OneClick.Setup.3.2.7.exe",
+        "size": 124830533,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/redpersongpt/OpCore-OneClick/releases/download/v3.2.7/OpCore-OneClick.Setup.3.2.7.exe"
       }
     ]
   },
@@ -2360,6 +2805,81 @@
         "isZip": false,
         "archHint": "x64",
         "downloadUrl": "https://github.com/echoVic/cleanzo/releases/download/v0.5.2/cleanzo-setup-0.5.2-amd64.exe"
+      }
+    ]
+  },
+  {
+    "repo": "shirenchuang/agentbro",
+    "name": "agentbro",
+    "description": "A desktop Dynamic Island for Claude Code, Codex, Gemini CLI and other AI coding agents on macOS and Windows. Track sessions, review permissions and answer questions without switching terminals.",
+    "avatar": "https://avatars.githubusercontent.com/u/10442648?v=4",
+    "stars": 162,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/shirenchuang/agentbro",
+    "releases": [
+      {
+        "tag": "v3.10.0",
+        "assetName": "AgentBro_3.10.0_x64-setup.exe",
+        "size": 14979181,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.10.0/AgentBro_3.10.0_x64-setup.exe"
+      },
+      {
+        "tag": "v3.9.0",
+        "assetName": "AgentBro_3.9.0_x64-setup.exe",
+        "size": 14961414,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.9.0/AgentBro_3.9.0_x64-setup.exe"
+      },
+      {
+        "tag": "v3.9.0-8",
+        "assetName": "AgentBro_3.9.0-8_x64-setup.exe",
+        "size": 14955848,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.9.0-8/AgentBro_3.9.0-8_x64-setup.exe"
+      },
+      {
+        "tag": "v3.9.0-7",
+        "assetName": "AgentBro_3.9.0-7_x64-setup.exe",
+        "size": 14941031,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.9.0-7/AgentBro_3.9.0-7_x64-setup.exe"
+      },
+      {
+        "tag": "v3.9.0-6",
+        "assetName": "AgentBro_3.9.0-6_x64-setup.exe",
+        "size": 14953917,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.9.0-6/AgentBro_3.9.0-6_x64-setup.exe"
+      },
+      {
+        "tag": "v3.9.0-5",
+        "assetName": "AgentBro_3.9.0-5_x64-setup.exe",
+        "size": 14945957,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.9.0-5/AgentBro_3.9.0-5_x64-setup.exe"
+      },
+      {
+        "tag": "v3.9.0-4",
+        "assetName": "AgentBro_3.9.0-4_x64-setup.exe",
+        "size": 14942689,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.9.0-4/AgentBro_3.9.0-4_x64-setup.exe"
+      },
+      {
+        "tag": "v3.9.0-3",
+        "assetName": "AgentBro_3.9.0-3_x64-setup.exe",
+        "size": 14950070,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/shirenchuang/agentbro/releases/download/v3.9.0-3/AgentBro_3.9.0-3_x64-setup.exe"
       }
     ]
   },
