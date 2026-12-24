@@ -2884,6 +2884,25 @@
     ]
   },
   {
+    "repo": "amnweb/thide",
+    "name": "thide",
+    "description": "A lightweight Windows 10/11 application to hide/show the taskbar with system tray and CLI control",
+    "avatar": "https://avatars.githubusercontent.com/u/16545063?v=4",
+    "stars": 158,
+    "license": "MIT",
+    "repoUrl": "https://github.com/amnweb/thide",
+    "releases": [
+      {
+        "tag": "v0.1.0",
+        "assetName": "thide.exe",
+        "size": 525312,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/amnweb/thide/releases/download/v0.1.0/thide.exe"
+      }
+    ]
+  },
+  {
     "repo": "neuviemeporte/f15se2-re",
     "name": "f15se2-re",
     "description": "Reconstructed source code for the Microprose game F-15 Strike Eagle 2 for MS-DOS",
@@ -2899,6 +2918,84 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/neuviemeporte/f15se2-re/releases/download/v0.9.0/egame.exe"
+      }
+    ]
+  },
+  {
+    "repo": "sindresorhus/windows-wallpaper",
+    "name": "windows-wallpaper",
+    "description": "Manage the desktop wallpaper on Windows",
+    "avatar": "https://avatars.githubusercontent.com/u/170270?v=4",
+    "stars": 123,
+    "license": "MIT",
+    "repoUrl": "https://github.com/sindresorhus/windows-wallpaper",
+    "releases": [
+      {
+        "tag": "v2.0.0",
+        "assetName": "wallpaper.exe",
+        "size": 90624,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/sindresorhus/windows-wallpaper/releases/download/v2.0.0/wallpaper.exe"
+      },
+      {
+        "tag": "v1.1.2",
+        "assetName": "wallpaper.exe",
+        "size": 16896,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/sindresorhus/windows-wallpaper/releases/download/v1.1.2/wallpaper.exe"
+      },
+      {
+        "tag": "1.1.1",
+        "assetName": "wallpaper.exe",
+        "size": 16896,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/sindresorhus/windows-wallpaper/releases/download/1.1.1/wallpaper.exe"
+      },
+      {
+        "tag": "1.1.0",
+        "assetName": "wallpaper.exe",
+        "size": 16896,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/sindresorhus/windows-wallpaper/releases/download/1.1.0/wallpaper.exe"
+      },
+      {
+        "tag": "1.0.0",
+        "assetName": "wallpaper.exe",
+        "size": 70059,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/sindresorhus/windows-wallpaper/releases/download/1.0.0/wallpaper.exe"
+      }
+    ]
+  },
+  {
+    "repo": "bartan34/yardmaster",
+    "name": "yardmaster",
+    "description": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets. Tray app, CLI, and MCP server.",
+    "avatar": "https://avatars.githubusercontent.com/u/111636414?v=4",
+    "stars": 123,
+    "license": "MIT",
+    "repoUrl": "https://github.com/bartan34/yardmaster",
+    "releases": [
+      {
+        "tag": "v0.2.0",
+        "assetName": "Yardmaster-Windows-x64-setup.exe",
+        "size": 8528923,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/bartan34/yardmaster/releases/download/v0.2.0/Yardmaster-Windows-x64-setup.exe"
+      },
+      {
+        "tag": "v0.1.0",
+        "assetName": "Yardmaster-Windows-x64-setup.exe",
+        "size": 6856000,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/bartan34/yardmaster/releases/download/v0.1.0/Yardmaster-Windows-x64-setup.exe"
       }
     ]
   },
@@ -3033,6 +3130,57 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/rafaelsg-01/soft-scroll/releases/download/0.1.0/SoftScroll-0.1.0.exe"
+      }
+    ]
+  },
+  {
+    "repo": "Dissimilis/FlashTester",
+    "name": "FlashTester",
+    "description": "Tests USB sticks, SD cards and disks for fake capacity, data loss and speed: h2testw plus a quick capacity probe, raw mode and reports. Windows, Linux, FreeBSD.",
+    "avatar": "https://avatars.githubusercontent.com/u/7642759?v=4",
+    "stars": 104,
+    "license": "MIT",
+    "repoUrl": "https://github.com/Dissimilis/FlashTester",
+    "releases": [
+      {
+        "tag": "v0.4.1",
+        "assetName": "flashtester.exe",
+        "size": 10166784,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/Dissimilis/FlashTester/releases/download/v0.4.1/flashtester.exe"
+      },
+      {
+        "tag": "v0.4.0",
+        "assetName": "flashtester.exe",
+        "size": 10166784,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/Dissimilis/FlashTester/releases/download/v0.4.0/flashtester.exe"
+      },
+      {
+        "tag": "v0.3.0",
+        "assetName": "flashtester.exe",
+        "size": 9802240,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/Dissimilis/FlashTester/releases/download/v0.3.0/flashtester.exe"
+      },
+      {
+        "tag": "v0.2.0",
+        "assetName": "flashtester.exe",
+        "size": 9801728,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/Dissimilis/FlashTester/releases/download/v0.2.0/flashtester.exe"
+      },
+      {
+        "tag": "v0.1.0",
+        "assetName": "flashtester.exe",
+        "size": 9397760,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/Dissimilis/FlashTester/releases/download/v0.1.0/flashtester.exe"
       }
     ]
   },
@@ -3183,6 +3331,81 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/misal1337/windows-chosen-utilities/releases/download/v1.10/Windows.Chosen.Utilities.exe"
+      }
+    ]
+  },
+  {
+    "repo": "fthomys/ReSettlered2",
+    "name": "ReSettlered2",
+    "description": "ReSettlered II: static recompilation of The Settlers II Gold Edition (Die Siedler II Gold Edition) to native C with SDL3",
+    "avatar": "https://avatars.githubusercontent.com/u/73954978?v=4",
+    "stars": 64,
+    "license": "GPL-3.0",
+    "repoUrl": "https://github.com/fthomys/ReSettlered2",
+    "releases": [
+      {
+        "tag": "nightly",
+        "assetName": "ReSettlered2-nightly-20261220-edd6352-windows-x86_64-setup.exe",
+        "size": 22497339,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/nightly/ReSettlered2-nightly-20261220-edd6352-windows-x86_64-setup.exe"
+      },
+      {
+        "tag": "v1.4.2",
+        "assetName": "ReSettlered2-v1.4.2-windows-x86_64-setup.exe",
+        "size": 22505677,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/v1.4.2/ReSettlered2-v1.4.2-windows-x86_64-setup.exe"
+      },
+      {
+        "tag": "v1.4.1",
+        "assetName": "ReSettlered2-v1.4.1-windows-x86_64-setup.exe",
+        "size": 22497172,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/v1.4.1/ReSettlered2-v1.4.1-windows-x86_64-setup.exe"
+      },
+      {
+        "tag": "v1.4.0",
+        "assetName": "ReSettlered2-v1.4.0-windows-x86_64-setup.exe",
+        "size": 22504726,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/v1.4.0/ReSettlered2-v1.4.0-windows-x86_64-setup.exe"
+      },
+      {
+        "tag": "v1.3.2",
+        "assetName": "ReSettlered2-v1.3.2-windows-x86_64-setup.exe",
+        "size": 22492489,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/v1.3.2/ReSettlered2-v1.3.2-windows-x86_64-setup.exe"
+      },
+      {
+        "tag": "v1.3.1",
+        "assetName": "ReSettlered2-v1.3.1-windows-x86_64-setup.exe",
+        "size": 22496275,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/v1.3.1/ReSettlered2-v1.3.1-windows-x86_64-setup.exe"
+      },
+      {
+        "tag": "v1.3.0",
+        "assetName": "ReSettlered2-v1.3.0-windows-x86_64-setup.exe",
+        "size": 22489518,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/v1.3.0/ReSettlered2-v1.3.0-windows-x86_64-setup.exe"
+      },
+      {
+        "tag": "v1.2.11",
+        "assetName": "ReSettlered2-v1.2.11-windows-x86_64-setup.exe",
+        "size": 22503234,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.11/ReSettlered2-v1.2.11-windows-x86_64-setup.exe"
       }
     ]
   },
