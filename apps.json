@@ -1,10 +1,85 @@
 [
   {
+    "repo": "t8y2/motty",
+    "name": "motty",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
+    "stars": 5611,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/t8y2/motty",
+    "releases": [
+      {
+        "tag": "v0.5.8",
+        "assetName": "motty-0.5.8-windows-amd64-setup.exe",
+        "size": 21579648,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.8/motty-0.5.8-windows-amd64-setup.exe"
+      },
+      {
+        "tag": "v0.5.7",
+        "assetName": "motty-0.5.7-windows-amd64-setup.exe",
+        "size": 21529232,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.7/motty-0.5.7-windows-amd64-setup.exe"
+      },
+      {
+        "tag": "v0.5.6",
+        "assetName": "motty-0.5.6-windows-amd64-setup.exe",
+        "size": 21384232,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.6/motty-0.5.6-windows-amd64-setup.exe"
+      },
+      {
+        "tag": "v0.5.5",
+        "assetName": "motty-0.5.5-windows-amd64-setup.exe",
+        "size": 21305288,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.5/motty-0.5.5-windows-amd64-setup.exe"
+      },
+      {
+        "tag": "v0.5.4",
+        "assetName": "motty-0.5.4-windows-amd64-setup.exe",
+        "size": 21280904,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.4/motty-0.5.4-windows-amd64-setup.exe"
+      },
+      {
+        "tag": "v0.5.3",
+        "assetName": "motty-0.5.3-windows-amd64-setup.exe",
+        "size": 21094760,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.3/motty-0.5.3-windows-amd64-setup.exe"
+      },
+      {
+        "tag": "v0.5.2",
+        "assetName": "motty-0.5.2-windows-amd64-setup.exe",
+        "size": 21033568,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.2/motty-0.5.2-windows-amd64-setup.exe"
+      },
+      {
+        "tag": "v0.5.1",
+        "assetName": "motty-0.5.1-windows-amd64-setup.exe",
+        "size": 20942480,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.5.1/motty-0.5.1-windows-amd64-setup.exe"
+      }
+    ]
+  },
+  {
     "repo": "omriharel/deej",
     "name": "deej",
     "description": "Set app volumes with real sliders! deej is an Arduino & Go project to let you build your own hardware mixer for Windows and Linux",
     "avatar": "https://avatars.githubusercontent.com/u/10298151?v=4",
-    "stars": 5545,
+    "stars": 5548,
     "license": "MIT",
     "repoUrl": "https://github.com/omriharel/deej",
     "releases": [
@@ -102,89 +177,22 @@
     ]
   },
   {
-    "repo": "t8y2/motty",
-    "name": "motty",
-    "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
-    "avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
-    "stars": 4989,
-    "license": "Apache-2.0",
-    "repoUrl": "https://github.com/t8y2/motty",
-    "releases": [
-      {
-        "tag": "v0.4.97",
-        "assetName": "motty-0.4.97-windows-amd64-setup.exe",
-        "size": 20474960,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.97/motty-0.4.97-windows-amd64-setup.exe"
-      },
-      {
-        "tag": "v0.4.96",
-        "assetName": "motty-0.4.96-windows-amd64-setup.exe",
-        "size": 20460168,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.96/motty-0.4.96-windows-amd64-setup.exe"
-      },
-      {
-        "tag": "v0.4.95",
-        "assetName": "motty-0.4.95-windows-amd64-setup.exe",
-        "size": 20344392,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.95/motty-0.4.95-windows-amd64-setup.exe"
-      },
-      {
-        "tag": "v0.4.94",
-        "assetName": "motty-0.4.94-windows-amd64-setup.exe",
-        "size": 20299464,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.94/motty-0.4.94-windows-amd64-setup.exe"
-      },
-      {
-        "tag": "v0.4.93",
-        "assetName": "motty-0.4.93-windows-amd64-setup.exe",
-        "size": 20275528,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.93/motty-0.4.93-windows-amd64-setup.exe"
-      },
-      {
-        "tag": "v0.4.92",
-        "assetName": "motty-0.4.92-windows-amd64-setup.exe",
-        "size": 20241560,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.92/motty-0.4.92-windows-amd64-setup.exe"
-      },
-      {
-        "tag": "v0.4.91",
-        "assetName": "motty-0.4.91-windows-amd64-setup.exe",
-        "size": 20090632,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.91/motty-0.4.91-windows-amd64-setup.exe"
-      },
-      {
-        "tag": "v0.4.90",
-        "assetName": "motty-0.4.90-windows-amd64-setup.exe",
-        "size": 20073896,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/t8y2/motty/releases/download/v0.4.90/motty-0.4.90-windows-amd64-setup.exe"
-      }
-    ]
-  },
-  {
     "repo": "Kuddev/pebrel",
     "name": "pebrel",
     "description": "A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.",
     "avatar": "https://avatars.githubusercontent.com/u/292709043?v=4",
-    "stars": 4148,
+    "stars": 4169,
     "license": "GPL-3.0",
     "repoUrl": "https://github.com/Kuddev/pebrel",
     "releases": [
+      {
+        "tag": "v2.7.0",
+        "assetName": "Pebrel-v2.7.0-windows-arm64-setup.exe",
+        "size": 35589072,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/Kuddev/pebrel/releases/download/v2.7.0/Pebrel-v2.7.0-windows-arm64-setup.exe"
+      },
       {
         "tag": "v2.6.81",
         "assetName": "Pebrel-v2.6.81-windows-arm64-setup.exe",
@@ -240,14 +248,6 @@
         "isZip": false,
         "archHint": "ARM64",
         "downloadUrl": "https://github.com/Kuddev/pebrel/releases/download/v2.6.2/Pebrel-v2.6.2-windows-arm64-setup.exe"
-      },
-      {
-        "tag": "v2.6.1",
-        "assetName": "Pebrel-v2.6.1-windows-arm64-setup.exe",
-        "size": 35013186,
-        "isZip": false,
-        "archHint": "ARM64",
-        "downloadUrl": "https://github.com/Kuddev/pebrel/releases/download/v2.6.1/Pebrel-v2.6.1-windows-arm64-setup.exe"
       }
     ]
   },
@@ -256,7 +256,7 @@
     "name": "hatchzip",
     "description": "HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.",
     "avatar": "https://avatars.githubusercontent.com/u/77008538?v=4",
-    "stars": 3889,
+    "stars": 4081,
     "license": "Apache-2.0",
     "repoUrl": "https://github.com/xevrion/hatchzip",
     "releases": [
@@ -331,7 +331,7 @@
     "name": "dosbox-x",
     "description": "DOSBox-X fork of the DOSBox project",
     "avatar": "https://avatars.githubusercontent.com/u/6245486?v=4",
-    "stars": 3855,
+    "stars": 3859,
     "license": "GPL-2.0",
     "repoUrl": "https://github.com/joncampbell123/dosbox-x",
     "releases": [
@@ -406,10 +406,18 @@
     "name": "tiez-clipboard",
     "description": "TieZ 是一款基于 Tauri 的跨平台剪贴板管理器 / A cross-platform clipboard manager with history, tags, sync, privacy protection, and fast daily workflows.",
     "avatar": "https://avatars.githubusercontent.com/u/89593868?v=4",
-    "stars": 3215,
+    "stars": 3221,
     "license": "GPL-3.0",
     "repoUrl": "https://github.com/jimuzhe/tiez-clipboard",
     "releases": [
+      {
+        "tag": "v1.0.0",
+        "assetName": "TieZ_1.0.0_x64-setup.exe",
+        "size": 4216489,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v1.0.0/TieZ_1.0.0_x64-setup.exe"
+      },
       {
         "tag": "beta-v1.0.0-rc.1",
         "assetName": "TieZ_1.0.0-rc.1_x64-setup.exe",
@@ -445,78 +453,11 @@
     ]
   },
   {
-    "repo": "CrossPaste/crosspaste-desktop",
-    "name": "crosspaste-desktop",
-    "description": "Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.",
-    "avatar": "https://avatars.githubusercontent.com/u/148413831?v=4",
-    "stars": 2799,
-    "license": "AGPL-3.0",
-    "repoUrl": "https://github.com/CrossPaste/crosspaste-desktop",
-    "releases": [
-      {
-        "tag": "2.3.2.2845",
-        "assetName": "crosspaste.exe",
-        "size": 742920,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.2.2845/crosspaste.exe"
-      },
-      {
-        "tag": "2.3.1.2781",
-        "assetName": "crosspaste.exe",
-        "size": 742920,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.1.2781/crosspaste.exe"
-      },
-      {
-        "tag": "2.3.0.2767",
-        "assetName": "crosspaste.exe",
-        "size": 742920,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.0.2767/crosspaste.exe"
-      },
-      {
-        "tag": "2.2.1.2706",
-        "assetName": "crosspaste.exe",
-        "size": 742920,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.2.1.2706/crosspaste.exe"
-      },
-      {
-        "tag": "2.2.0.2544",
-        "assetName": "crosspaste.exe",
-        "size": 742920,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.2.0.2544/crosspaste.exe"
-      },
-      {
-        "tag": "2.1.7.2461",
-        "assetName": "crosspaste.exe",
-        "size": 742920,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.1.7.2461/crosspaste.exe"
-      },
-      {
-        "tag": "2.1.6.2390",
-        "assetName": "crosspaste.exe",
-        "size": 742920,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.1.6.2390/crosspaste.exe"
-      }
-    ]
-  },
-  {
     "repo": "leepokai/Codync",
     "name": "Codync",
     "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
     "avatar": "https://avatars.githubusercontent.com/u/109857817?v=4",
-    "stars": 2761,
+    "stars": 2812,
     "license": "Apache-2.0",
     "repoUrl": "https://github.com/leepokai/Codync",
     "releases": [
@@ -587,11 +528,86 @@
     ]
   },
   {
+    "repo": "CrossPaste/crosspaste-desktop",
+    "name": "crosspaste-desktop",
+    "description": "Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.",
+    "avatar": "https://avatars.githubusercontent.com/u/148413831?v=4",
+    "stars": 2810,
+    "license": "AGPL-3.0",
+    "repoUrl": "https://github.com/CrossPaste/crosspaste-desktop",
+    "releases": [
+      {
+        "tag": "3.0.0.3190",
+        "assetName": "CrossPaste-3.0.0-windows-arm64-setup.exe",
+        "size": 73377792,
+        "isZip": false,
+        "archHint": "ARM64",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/3.0.0.3190/CrossPaste-3.0.0-windows-arm64-setup.exe"
+      },
+      {
+        "tag": "2.3.2.2845",
+        "assetName": "crosspaste.exe",
+        "size": 742920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.2.2845/crosspaste.exe"
+      },
+      {
+        "tag": "2.3.1.2781",
+        "assetName": "crosspaste.exe",
+        "size": 742920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.1.2781/crosspaste.exe"
+      },
+      {
+        "tag": "2.3.0.2767",
+        "assetName": "crosspaste.exe",
+        "size": 742920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.3.0.2767/crosspaste.exe"
+      },
+      {
+        "tag": "2.2.1.2706",
+        "assetName": "crosspaste.exe",
+        "size": 742920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.2.1.2706/crosspaste.exe"
+      },
+      {
+        "tag": "2.2.0.2544",
+        "assetName": "crosspaste.exe",
+        "size": 742920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.2.0.2544/crosspaste.exe"
+      },
+      {
+        "tag": "2.1.7.2461",
+        "assetName": "crosspaste.exe",
+        "size": 742920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.1.7.2461/crosspaste.exe"
+      },
+      {
+        "tag": "2.1.6.2390",
+        "assetName": "crosspaste.exe",
+        "size": 742920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/2.1.6.2390/crosspaste.exe"
+      }
+    ]
+  },
+  {
     "repo": "mosheng1/QuickClipboard",
     "name": "QuickClipboard",
     "description": "QuickClipboard 是一款跨平台剪贴板增强工具（现支持Windows，Android），基于 Tauri 2 + Rust + React 构建。它在你复制的那一刻就开始工作——自动记录文本、图片、富文本、文件，让你随时找回曾经复制过的任何内容。不只是记录，QuickClipboard 还集成了贴图、OCR、局域网同步等能力，是日常办公效率的全面提升",
     "avatar": "https://avatars.githubusercontent.com/u/75206669?v=4",
-    "stars": 2034,
+    "stars": 2029,
     "license": "Apache-2.0",
     "repoUrl": "https://github.com/mosheng1/QuickClipboard",
     "releases": [
@@ -666,73 +682,148 @@
     "name": "rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
-    "stars": 917,
+    "stars": 1683,
     "license": "MIT",
     "repoUrl": "https://github.com/rustyardorg/rustyard",
     "releases": [
       {
-        "tag": "v0.41.3",
+        "tag": "v0.53.2",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10260992,
+        "size": 10603008,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.41.3/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.53.2/rustyard-aarch64-pc-windows-msvc-setup.exe"
       },
       {
-        "tag": "v0.41.2",
+        "tag": "v0.53.1",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10260992,
+        "size": 10600960,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.41.2/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.53.1/rustyard-aarch64-pc-windows-msvc-setup.exe"
       },
       {
-        "tag": "v0.41.1",
+        "tag": "v0.53.0",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10260992,
+        "size": 10584064,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.41.1/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.53.0/rustyard-aarch64-pc-windows-msvc-setup.exe"
       },
       {
-        "tag": "v0.41.0",
+        "tag": "v0.52.4",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10260480,
+        "size": 10575360,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.41.0/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.52.4/rustyard-aarch64-pc-windows-msvc-setup.exe"
       },
       {
-        "tag": "v0.40.2",
+        "tag": "v0.52.3",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10241024,
+        "size": 10591744,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.40.2/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.52.3/rustyard-aarch64-pc-windows-msvc-setup.exe"
       },
       {
-        "tag": "v0.40.1",
+        "tag": "v0.52.2",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10238464,
+        "size": 10583040,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.40.1/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.52.2/rustyard-aarch64-pc-windows-msvc-setup.exe"
       },
       {
-        "tag": "v0.40.0",
+        "tag": "v0.52.1",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10238464,
+        "size": 10573824,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.40.0/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.52.1/rustyard-aarch64-pc-windows-msvc-setup.exe"
       },
       {
-        "tag": "v0.39.3",
+        "tag": "v0.52.0",
         "assetName": "rustyard-aarch64-pc-windows-msvc-setup.exe",
-        "size": 10235392,
+        "size": 10574336,
         "isZip": false,
         "archHint": "ARM64",
-        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.39.3/rustyard-aarch64-pc-windows-msvc-setup.exe"
+        "downloadUrl": "https://github.com/rustyardorg/rustyard/releases/download/v0.52.0/rustyard-aarch64-pc-windows-msvc-setup.exe"
+      }
+    ]
+  },
+  {
+    "repo": "loysger/Antigravity",
+    "name": "Antigravity",
+    "description": "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude 5.5.",
+    "avatar": "https://avatars.githubusercontent.com/u/48333274?v=4",
+    "stars": 1231,
+    "license": "MIT",
+    "repoUrl": "https://github.com/loysger/Antigravity",
+    "releases": [
+      {
+        "tag": "v1.0.85",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 11404800,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.85/antigravity-windows-x64.exe"
+      },
+      {
+        "tag": "v1.0.86",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 11404800,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.86/antigravity-windows-x64.exe"
+      },
+      {
+        "tag": "v1.0.84",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 11310592,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.84/antigravity-windows-x64.exe"
+      },
+      {
+        "tag": "v1.0.83",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 11297792,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.83/antigravity-windows-x64.exe"
+      },
+      {
+        "tag": "v1.0.82",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 11194880,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.82/antigravity-windows-x64.exe"
+      },
+      {
+        "tag": "v1.0.81",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 10740224,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.81/antigravity-windows-x64.exe"
+      },
+      {
+        "tag": "v1.0.80",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 10737664,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.80/antigravity-windows-x64.exe"
+      },
+      {
+        "tag": "v1.0.79",
+        "assetName": "antigravity-windows-x64.exe",
+        "size": 10756608,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/loysger/Antigravity/releases/download/v1.0.79/antigravity-windows-x64.exe"
       }
     ]
   },
@@ -741,7 +832,7 @@
     "name": "3z9wopt",
     "description": "一款能清垃圾、优化系统、查硬件、管理启动项、查磁盘空间占用、分析蓝屏——等10个模块，外加 32 个系统原生小工具的小巧好用的软件。 Portable Windows 10/11 cleaner & optimizer in Go — 93 cleanup targets, 156 tweaks, 15 MB single EXE.",
     "avatar": "https://avatars.githubusercontent.com/u/78062541?v=4",
-    "stars": 843,
+    "stars": 860,
     "license": "GPL-3.0",
     "repoUrl": "https://github.com/3z9w/3z9wopt",
     "releases": [
@@ -752,6 +843,81 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/3z9w/3z9wopt/releases/download/v1.2.1/3z9wOpt_v1.2.1.exe"
+      }
+    ]
+  },
+  {
+    "repo": "chenhg5/linker",
+    "name": "linker",
+    "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP support, and a browser profile launcher.",
+    "avatar": "https://avatars.githubusercontent.com/u/4344486?v=4",
+    "stars": 854,
+    "license": "GPL-3.0",
+    "repoUrl": "https://github.com/chenhg5/linker",
+    "releases": [
+      {
+        "tag": "v0.7.21",
+        "assetName": "Linker_v0.7.21_windows_amd64.exe",
+        "size": 63183360,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.21/Linker_v0.7.21_windows_amd64.exe"
+      },
+      {
+        "tag": "v0.7.20",
+        "assetName": "Linker_v0.7.20_windows_amd64.exe",
+        "size": 62684672,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.20/Linker_v0.7.20_windows_amd64.exe"
+      },
+      {
+        "tag": "v0.7.19",
+        "assetName": "Linker_v0.7.19_windows_amd64.exe",
+        "size": 56780800,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.19/Linker_v0.7.19_windows_amd64.exe"
+      },
+      {
+        "tag": "v0.7.18",
+        "assetName": "Linker_v0.7.18_windows_amd64.exe",
+        "size": 56767488,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.18/Linker_v0.7.18_windows_amd64.exe"
+      },
+      {
+        "tag": "v0.7.17",
+        "assetName": "Linker_v0.7.17_windows_amd64.exe",
+        "size": 56713728,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.17/Linker_v0.7.17_windows_amd64.exe"
+      },
+      {
+        "tag": "v0.7.16",
+        "assetName": "Linker_v0.7.16_windows_amd64.exe",
+        "size": 56541696,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.16/Linker_v0.7.16_windows_amd64.exe"
+      },
+      {
+        "tag": "v0.7.15",
+        "assetName": "Linker_v0.7.15_windows_amd64.exe",
+        "size": 56483328,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.15/Linker_v0.7.15_windows_amd64.exe"
+      },
+      {
+        "tag": "v0.7.14",
+        "assetName": "Linker_v0.7.14_windows_amd64.exe",
+        "size": 56446464,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.7.14/Linker_v0.7.14_windows_amd64.exe"
       }
     ]
   },
@@ -835,7 +1001,7 @@
     "name": "ergo",
     "description": "The management of multiple apps running over different ports made easy",
     "avatar": "https://avatars.githubusercontent.com/u/3959744?v=4",
-    "stars": 651,
+    "stars": 650,
     "license": "MIT",
     "repoUrl": "https://github.com/cristianoliveira/ergo",
     "releases": [
@@ -1052,10 +1218,50 @@
     "name": "sshyard",
     "description": "SSHYard is a native desktop SSH / SFTP client for macOS, Windows and Linux, bringing terminals, file management and AI assistance into one app. | SSHYard 是一款跨平台桌面 SSH / SFTP 客户端，支持 macOS、Windows 和 Linux，搭配 AI Agent以及更多工具帮助您提升效率",
     "avatar": "https://avatars.githubusercontent.com/u/20410697?v=4",
-    "stars": 455,
+    "stars": 466,
     "license": "AGPL-3.0",
     "repoUrl": "https://github.com/Licoy/sshyard",
     "releases": [
+      {
+        "tag": "v1.18.0",
+        "assetName": "sshyard-setup-1.18.0-amd64.exe",
+        "size": 11889629,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.18.0/sshyard-setup-1.18.0-amd64.exe"
+      },
+      {
+        "tag": "v1.17.0",
+        "assetName": "sshyard-setup-1.17.0-amd64.exe",
+        "size": 11838121,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.17.0/sshyard-setup-1.17.0-amd64.exe"
+      },
+      {
+        "tag": "v1.16.0",
+        "assetName": "sshyard-setup-1.16.0-amd64.exe",
+        "size": 11807372,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.16.0/sshyard-setup-1.16.0-amd64.exe"
+      },
+      {
+        "tag": "v1.15.1",
+        "assetName": "sshyard-setup-1.15.1-amd64.exe",
+        "size": 11783671,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.15.1/sshyard-setup-1.15.1-amd64.exe"
+      },
+      {
+        "tag": "v1.15.0",
+        "assetName": "sshyard-setup-1.15.0-amd64.exe",
+        "size": 11782368,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.15.0/sshyard-setup-1.15.0-amd64.exe"
+      },
       {
         "tag": "v1.14.0",
         "assetName": "sshyard-setup-1.14.0-amd64.exe",
@@ -1079,46 +1285,6 @@
         "isZip": false,
         "archHint": "x64",
         "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.12.0/sshyard-setup-1.12.0-amd64.exe"
-      },
-      {
-        "tag": "v1.11.2",
-        "assetName": "sshyard-setup-1.11.2-amd64.exe",
-        "size": 11558768,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.11.2/sshyard-setup-1.11.2-amd64.exe"
-      },
-      {
-        "tag": "v1.11.1",
-        "assetName": "sshyard-setup-1.11.1-amd64.exe",
-        "size": 11561205,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.11.1/sshyard-setup-1.11.1-amd64.exe"
-      },
-      {
-        "tag": "v1.11.0",
-        "assetName": "sshyard-setup-1.11.0-amd64.exe",
-        "size": 11551611,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.11.0/sshyard-setup-1.11.0-amd64.exe"
-      },
-      {
-        "tag": "v1.10.1",
-        "assetName": "sshyard-setup-1.10.1-amd64.exe",
-        "size": 11425264,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.10.1/sshyard-setup-1.10.1-amd64.exe"
-      },
-      {
-        "tag": "v1.10.0",
-        "assetName": "sshyard-setup-1.10.0-amd64.exe",
-        "size": 11409302,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/Licoy/sshyard/releases/download/v1.10.0/sshyard-setup-1.10.0-amd64.exe"
       }
     ]
   },
@@ -1186,6 +1352,33 @@
         "isZip": false,
         "archHint": "x64",
         "downloadUrl": "https://github.com/jordond/dfdu/releases/download/v0.5.0/dfdu-gui-x86_64-pc-windows-msvc-setup.exe"
+      }
+    ]
+  },
+  {
+    "repo": "xyproto/tinyhat",
+    "name": "tinyhat",
+    "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
+    "avatar": "https://avatars.githubusercontent.com/u/52813?v=4",
+    "stars": 409,
+    "license": "BSD-3-Clause",
+    "repoUrl": "https://github.com/xyproto/tinyhat",
+    "releases": [
+      {
+        "tag": "v1.0.6",
+        "assetName": "tinyhat-1.0.6.exe",
+        "size": 507838464,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/xyproto/tinyhat/releases/download/v1.0.6/tinyhat-1.0.6.exe"
+      },
+      {
+        "tag": "v1.0.5",
+        "assetName": "tinyhat-1.0.5.exe",
+        "size": 483849728,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/xyproto/tinyhat/releases/download/v1.0.5/tinyhat-1.0.5.exe"
       }
     ]
   },
@@ -1451,6 +1644,22 @@
     "repoUrl": "https://github.com/jens-duttke/usage-monitor-for-claude",
     "releases": [
       {
+        "tag": "v1.28.1",
+        "assetName": "UsageMonitorForClaude.exe",
+        "size": 13452432,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v1.28.1/UsageMonitorForClaude.exe"
+      },
+      {
+        "tag": "v1.28.0",
+        "assetName": "UsageMonitorForClaude.exe",
+        "size": 13451120,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v1.28.0/UsageMonitorForClaude.exe"
+      },
+      {
         "tag": "v1.27.1",
         "assetName": "UsageMonitorForClaude.exe",
         "size": 13443520,
@@ -1497,22 +1706,6 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v1.23.0/UsageMonitorForClaude.exe"
-      },
-      {
-        "tag": "v1.22.0",
-        "assetName": "UsageMonitorForClaude.exe",
-        "size": 13366020,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v1.22.0/UsageMonitorForClaude.exe"
-      },
-      {
-        "tag": "v1.21.0",
-        "assetName": "UsageMonitorForClaude.exe",
-        "size": 13333853,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v1.21.0/UsageMonitorForClaude.exe"
       }
     ]
   },
@@ -1521,10 +1714,18 @@
     "name": "Quosparr",
     "description": "🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (Antigravity) and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and API relay switching | 原生 macOS、Windows、Linux 菜单栏与托盘应用，统一查看 Codex、Claude、Gemini（Antigravity）、Grok 额度、重置动态、API 等价成本与本机会话，支持多账号与中转 API 切换",
     "avatar": "https://avatars.githubusercontent.com/u/20410697?v=4",
-    "stars": 350,
+    "stars": 352,
     "license": "AGPL-3.0",
     "repoUrl": "https://github.com/Licoy/Quosparr",
     "releases": [
+      {
+        "tag": "v1.13.8",
+        "assetName": "Quosparr.Setup.1.13.8.amd64.exe",
+        "size": 9700390,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/Licoy/Quosparr/releases/download/v1.13.8/Quosparr.Setup.1.13.8.amd64.exe"
+      },
       {
         "tag": "v1.13.7",
         "assetName": "Quosparr.Setup.1.13.7.amd64.exe",
@@ -1580,14 +1781,6 @@
         "isZip": false,
         "archHint": "x64",
         "downloadUrl": "https://github.com/Licoy/Quosparr/releases/download/v1.13.1/Quosparr.Setup.1.13.1.amd64.exe"
-      },
-      {
-        "tag": "v1.13.0",
-        "assetName": "Quosparr.Setup.1.13.0.amd64.exe",
-        "size": 9649365,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/Licoy/Quosparr/releases/download/v1.13.0/Quosparr.Setup.1.13.0.amd64.exe"
       }
     ]
   },
@@ -1667,105 +1860,11 @@
     ]
   },
   {
-    "repo": "chenhg5/linker",
-    "name": "linker",
-    "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP support, and a browser profile launcher.",
-    "avatar": "https://avatars.githubusercontent.com/u/4344486?v=4",
-    "stars": 305,
-    "license": "GPL-3.0",
-    "repoUrl": "https://github.com/chenhg5/linker",
-    "releases": [
-      {
-        "tag": "v0.5.1",
-        "assetName": "Linker_v0.5.1_windows_amd64.exe",
-        "size": 77556224,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.5.1/Linker_v0.5.1_windows_amd64.exe"
-      },
-      {
-        "tag": "v0.5.0",
-        "assetName": "Linker_v0.5.0_windows_amd64.exe",
-        "size": 77556224,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.5.0/Linker_v0.5.0_windows_amd64.exe"
-      },
-      {
-        "tag": "v0.4.4",
-        "assetName": "Linker_v0.4.4_windows_amd64.exe",
-        "size": 77541376,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.4.4/Linker_v0.4.4_windows_amd64.exe"
-      },
-      {
-        "tag": "v0.4.3",
-        "assetName": "Linker_v0.4.3_windows_amd64.exe",
-        "size": 77524480,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.4.3/Linker_v0.4.3_windows_amd64.exe"
-      },
-      {
-        "tag": "v0.4.2",
-        "assetName": "Linker_v0.4.2_windows_amd64.exe",
-        "size": 77508096,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.4.2/Linker_v0.4.2_windows_amd64.exe"
-      },
-      {
-        "tag": "v0.4.1",
-        "assetName": "Linker_v0.4.1_windows_amd64.exe",
-        "size": 77504000,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.4.1/Linker_v0.4.1_windows_amd64.exe"
-      },
-      {
-        "tag": "v0.4.0",
-        "assetName": "Linker_v0.4.0_windows_amd64.exe",
-        "size": 77497344,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.4.0/Linker_v0.4.0_windows_amd64.exe"
-      },
-      {
-        "tag": "v0.3.38",
-        "assetName": "Linker_v0.3.38_windows_amd64.exe",
-        "size": 77326336,
-        "isZip": false,
-        "archHint": "x64",
-        "downloadUrl": "https://github.com/chenhg5/linker/releases/download/v0.3.38/Linker_v0.3.38_windows_amd64.exe"
-      }
-    ]
-  },
-  {
-    "repo": "psmux/pstop",
-    "name": "pstop",
-    "description": "htop for Windows . TUI system monitor with per-core CPU bars, memory/swap/network, tree view, process kill, 7 color schemes, mouse support. cargo install pstop",
-    "avatar": "https://avatars.githubusercontent.com/u/52248669?v=4",
-    "stars": 287,
-    "license": "MIT",
-    "repoUrl": "https://github.com/psmux/pstop",
-    "releases": [
-      {
-        "tag": "v0.5.0",
-        "assetName": "htop.exe",
-        "size": 214528,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/psmux/pstop/releases/download/v0.5.0/htop.exe"
-      }
-    ]
-  },
-  {
     "repo": "HaujetZhao/IME-Indicator",
     "name": "IME-Indicator",
     "description": "Windows 输入法状态指示器：光标/鼠标旁一个小色点，显示中/英/日/韩及任意语言与 CapsLock，进输入框自动切换。Rust 单文件 exe。 | Lightweight Windows 10/11 IME & Caps Lock indicator — one dot at the caret/mouse, per-app auto-switch, portable single exe.",
     "avatar": "https://avatars.githubusercontent.com/u/19181833?v=4",
-    "stars": 285,
+    "stars": 301,
     "license": "MIT",
     "repoUrl": "https://github.com/HaujetZhao/IME-Indicator",
     "releases": [
@@ -1832,6 +1931,25 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/HaujetZhao/IME-Indicator/releases/download/v0.16.0/IME-Indicator.exe"
+      }
+    ]
+  },
+  {
+    "repo": "psmux/pstop",
+    "name": "pstop",
+    "description": "htop for Windows . TUI system monitor with per-core CPU bars, memory/swap/network, tree view, process kill, 7 color schemes, mouse support. cargo install pstop",
+    "avatar": "https://avatars.githubusercontent.com/u/52248669?v=4",
+    "stars": 287,
+    "license": "MIT",
+    "repoUrl": "https://github.com/psmux/pstop",
+    "releases": [
+      {
+        "tag": "v0.5.0",
+        "assetName": "htop.exe",
+        "size": 214528,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/psmux/pstop/releases/download/v0.5.0/htop.exe"
       }
     ]
   },
@@ -1930,29 +2048,77 @@
     ]
   },
   {
-    "repo": "xyproto/tinyhat",
-    "name": "tinyhat",
-    "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
-    "avatar": "https://avatars.githubusercontent.com/u/52813?v=4",
-    "stars": 237,
-    "license": "BSD-3-Clause",
-    "repoUrl": "https://github.com/xyproto/tinyhat",
+    "repo": "myco-ai/myco",
+    "name": "myco",
+    "description": "All your AI agents, one app. Use the Claude Code, Codex and other agents you already pay for: run several at once, reach your other computers and your phone, put them on a schedule. Mac, Windows, Linux and iPhone; self-hosted.",
+    "avatar": "https://avatars.githubusercontent.com/u/360654248?v=4",
+    "stars": 240,
+    "license": "MIT",
+    "repoUrl": "https://github.com/myco-ai/myco",
     "releases": [
       {
-        "tag": "v1.0.6",
-        "assetName": "tinyhat-1.0.6.exe",
-        "size": 507838464,
+        "tag": "v0.25.26",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40468992,
         "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/xyproto/tinyhat/releases/download/v1.0.6/tinyhat-1.0.6.exe"
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.26/myco-app-windows-amd64.exe"
       },
       {
-        "tag": "v1.0.5",
-        "assetName": "tinyhat-1.0.5.exe",
-        "size": 483849728,
+        "tag": "v0.25.25",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40379392,
         "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/xyproto/tinyhat/releases/download/v1.0.5/tinyhat-1.0.5.exe"
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.25/myco-app-windows-amd64.exe"
+      },
+      {
+        "tag": "v0.25.24",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40372224,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.24/myco-app-windows-amd64.exe"
+      },
+      {
+        "tag": "v0.25.23",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40369152,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.23/myco-app-windows-amd64.exe"
+      },
+      {
+        "tag": "v0.25.22",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40235520,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.22/myco-app-windows-amd64.exe"
+      },
+      {
+        "tag": "v0.25.21",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40177664,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.21/myco-app-windows-amd64.exe"
+      },
+      {
+        "tag": "v0.25.20",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40153600,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.20/myco-app-windows-amd64.exe"
+      },
+      {
+        "tag": "v0.25.19",
+        "assetName": "myco-app-windows-amd64.exe",
+        "size": 40152576,
+        "isZip": false,
+        "archHint": "x64",
+        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.19/myco-app-windows-amd64.exe"
       }
     ]
   },
@@ -2032,77 +2198,77 @@
     ]
   },
   {
-    "repo": "myco-ai/myco",
-    "name": "myco",
-    "description": "All your AI agents, one app. Use the Claude Code, Codex and other agents you already pay for: run several at once, reach your other computers and your phone, put them on a schedule. Mac, Windows, Linux and iPhone; self-hosted.",
-    "avatar": "https://avatars.githubusercontent.com/u/360654248?v=4",
-    "stars": 233,
-    "license": "MIT",
-    "repoUrl": "https://github.com/myco-ai/myco",
+    "repo": "boracomet/gocker",
+    "name": "gocker",
+    "description": "Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD.",
+    "avatar": "https://avatars.githubusercontent.com/u/61391064?v=4",
+    "stars": 232,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/boracomet/gocker",
     "releases": [
       {
-        "tag": "v0.25.21",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 40177664,
+        "tag": "v0.4.0",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 52764160,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.21/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.4.0/gocker-windows-amd64.exe"
       },
       {
-        "tag": "v0.25.20",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 40153600,
+        "tag": "v0.3.5",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 44894720,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.20/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.3.5/gocker-windows-amd64.exe"
       },
       {
-        "tag": "v0.25.19",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 40152576,
+        "tag": "v0.3.4",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 44863488,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.19/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.3.4/gocker-windows-amd64.exe"
       },
       {
-        "tag": "v0.25.18",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 40076800,
+        "tag": "v0.3.3",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 44858880,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.18/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.3.3/gocker-windows-amd64.exe"
       },
       {
-        "tag": "v0.25.17",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 40046592,
+        "tag": "v0.3.1",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 51180544,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.17/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.3.1/gocker-windows-amd64.exe"
       },
       {
-        "tag": "v0.25.16",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 40005120,
+        "tag": "v0.3.0",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 50314752,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.16/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.3.0/gocker-windows-amd64.exe"
       },
       {
-        "tag": "v0.25.15",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 39956992,
+        "tag": "v0.2.0",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 37186560,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.15/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.2.0/gocker-windows-amd64.exe"
       },
       {
-        "tag": "v0.25.14",
-        "assetName": "myco-app-windows-amd64.exe",
-        "size": 39948288,
+        "tag": "v0.1.0",
+        "assetName": "gocker-windows-amd64.exe",
+        "size": 37019648,
         "isZip": false,
         "archHint": "x64",
-        "downloadUrl": "https://github.com/myco-ai/myco/releases/download/v0.25.14/myco-app-windows-amd64.exe"
+        "downloadUrl": "https://github.com/boracomet/gocker/releases/download/v0.1.0/gocker-windows-amd64.exe"
       }
     ]
   },
@@ -2308,89 +2474,54 @@
     ]
   },
   {
-    "repo": "1dustindavis/gorilla",
-    "name": "gorilla",
-    "description": "Munki-like Windows App Management",
-    "avatar": "https://avatars.githubusercontent.com/u/6790250?v=4",
-    "stars": 195,
-    "license": "Apache-2.0",
-    "repoUrl": "https://github.com/1dustindavis/gorilla",
-    "releases": [
-      {
-        "tag": "v2.31.9",
-        "assetName": "gorilla-2.31.9.exe",
-        "size": 16604160,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.9/gorilla-2.31.9.exe"
-      },
-      {
-        "tag": "v2.31.8",
-        "assetName": "gorilla-2.31.8.exe",
-        "size": 16601088,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.8/gorilla-2.31.8.exe"
-      },
-      {
-        "tag": "v2.31.7",
-        "assetName": "gorilla-2.31.7.exe",
-        "size": 16598528,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.7/gorilla-2.31.7.exe"
-      },
-      {
-        "tag": "v2.31.6",
-        "assetName": "gorilla-2.31.6.exe",
-        "size": 16598528,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.6/gorilla-2.31.6.exe"
-      },
-      {
-        "tag": "v2.31.5",
-        "assetName": "gorilla-2.31.5.exe",
-        "size": 16598528,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.5/gorilla-2.31.5.exe"
-      },
-      {
-        "tag": "v2.31.4",
-        "assetName": "gorilla-2.31.4.exe",
-        "size": 16565248,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.4/gorilla-2.31.4.exe"
-      },
-      {
-        "tag": "v2.31.3",
-        "assetName": "gorilla-2.31.3.exe",
-        "size": 16565248,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.3/gorilla-2.31.3.exe"
-      },
-      {
-        "tag": "v2.31.2",
-        "assetName": "gorilla-2.31.2.exe",
-        "size": 16549376,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.2/gorilla-2.31.2.exe"
-      }
-    ]
-  },
-  {
     "repo": "JRpersonal/streborn",
     "name": "streborn",
     "description": "Cloud-free revival for Bose SoundTouch speakers: internet radio, Spotify Connect, hardware preset buttons, multiroom. The desktop app (Windows, macOS, Linux) installs it onto the speaker over your home network; no Bose cloud, no account. Independent open source project, donation funded, MIT license.",
     "avatar": "https://avatars.githubusercontent.com/u/12224738?v=4",
-    "stars": 190,
+    "stars": 199,
     "license": "Apache-2.0",
     "repoUrl": "https://github.com/JRpersonal/streborn",
     "releases": [
+      {
+        "tag": "v1.23.0",
+        "assetName": "STR-Windows.exe",
+        "size": 61069432,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.23.0/STR-Windows.exe"
+      },
+      {
+        "tag": "v1.22.3",
+        "assetName": "STR-Windows.exe",
+        "size": 60982392,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.22.3/STR-Windows.exe"
+      },
+      {
+        "tag": "v1.22.2",
+        "assetName": "STR-Windows.exe",
+        "size": 61004920,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.22.2/STR-Windows.exe"
+      },
+      {
+        "tag": "v1.22.1",
+        "assetName": "STR-Windows.exe",
+        "size": 60986488,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.22.1/STR-Windows.exe"
+      },
+      {
+        "tag": "v1.22.0",
+        "assetName": "STR-Windows.exe",
+        "size": 60980856,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.22.0/STR-Windows.exe"
+      },
       {
         "tag": "v1.21.0",
         "assetName": "STR-Windows.exe",
@@ -2414,46 +2545,81 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.20.4/STR-Windows.exe"
-      },
+      }
+    ]
+  },
+  {
+    "repo": "1dustindavis/gorilla",
+    "name": "gorilla",
+    "description": "Munki-like Windows App Management",
+    "avatar": "https://avatars.githubusercontent.com/u/6790250?v=4",
+    "stars": 195,
+    "license": "Apache-2.0",
+    "repoUrl": "https://github.com/1dustindavis/gorilla",
+    "releases": [
       {
-        "tag": "v1.20.3",
-        "assetName": "STR-Windows.exe",
-        "size": 60364408,
+        "tag": "v2.31.18",
+        "assetName": "gorilla-2.31.18.exe",
+        "size": 16694784,
         "isZip": false,
         "archHint": "",
-        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.20.3/STR-Windows.exe"
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.18/gorilla-2.31.18.exe"
       },
       {
-        "tag": "v1.20.2",
-        "assetName": "STR-Windows.exe",
-        "size": 60217976,
+        "tag": "v2.31.17",
+        "assetName": "gorilla-2.31.17.exe",
+        "size": 16670208,
         "isZip": false,
         "archHint": "",
-        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.20.2/STR-Windows.exe"
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.17/gorilla-2.31.17.exe"
       },
       {
-        "tag": "v1.20.1",
-        "assetName": "STR-Windows.exe",
-        "size": 60191864,
+        "tag": "v2.31.16",
+        "assetName": "gorilla-2.31.16.exe",
+        "size": 16670208,
         "isZip": false,
         "archHint": "",
-        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.20.1/STR-Windows.exe"
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.16/gorilla-2.31.16.exe"
       },
       {
-        "tag": "v1.20.0",
-        "assetName": "STR-Windows.exe",
-        "size": 60093560,
+        "tag": "v2.31.15",
+        "assetName": "gorilla-2.31.15.exe",
+        "size": 16662016,
         "isZip": false,
         "archHint": "",
-        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.20.0/STR-Windows.exe"
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.15/gorilla-2.31.15.exe"
       },
       {
-        "tag": "v1.19.0",
-        "assetName": "STR-Windows.exe",
-        "size": 59507832,
+        "tag": "v2.31.14",
+        "assetName": "gorilla-2.31.14.exe",
+        "size": 16662016,
         "isZip": false,
         "archHint": "",
-        "downloadUrl": "https://github.com/JRpersonal/streborn/releases/download/v1.19.0/STR-Windows.exe"
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.14/gorilla-2.31.14.exe"
+      },
+      {
+        "tag": "v2.31.13",
+        "assetName": "gorilla-2.31.13.exe",
+        "size": 16662016,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.13/gorilla-2.31.13.exe"
+      },
+      {
+        "tag": "v2.31.12",
+        "assetName": "gorilla-2.31.12.exe",
+        "size": 16662016,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.12/gorilla-2.31.12.exe"
+      },
+      {
+        "tag": "v2.31.11",
+        "assetName": "gorilla-2.31.11.exe",
+        "size": 16625152,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/1dustindavis/gorilla/releases/download/v2.31.11/gorilla-2.31.11.exe"
       }
     ]
   },
@@ -2738,7 +2904,7 @@
     "name": "cleanzo",
     "description": "看得懂 AI 和开发工具吃了多少空间、删了还能拿回来的 Mac / Windows 清理器 · A safety-first macOS + Windows cleaner: junk rules, space analysis, AI tool & skill cleanup, app updater",
     "avatar": "https://avatars.githubusercontent.com/u/16428813?v=4",
-    "stars": 168,
+    "stars": 170,
     "license": "MIT",
     "repoUrl": "https://github.com/echoVic/cleanzo",
     "releases": [
@@ -3187,12 +3353,20 @@
   {
     "repo": "SteveTheKiller/KillerScan",
     "name": "KillerScan",
-    "description": "Fast open-source network scanner for field techs. ARP + ping discovery, port probing, active fingerprinting (HTTP, SSH, TLS, NetBIOS, SNMP), and weighted-score device classification. Portable Windows exe, plus Linux .deb, .rpm and .tar.gz.",
+    "description": "Fast open-source network scanner for field techs on Windows and Linux. Finds devices with ARP, ping, mDNS and SSDP, and identifies them by ports, HTTP, SSH, TLS, NetBIOS and SNMP. Adds topology maps, scan history, Keep Alive monitoring, terminals and a speed test. Portable exe on Windows, .deb, .rpm and .tar.gz on Linux.",
     "avatar": "https://avatars.githubusercontent.com/u/268099285?v=4",
-    "stars": 71,
+    "stars": 72,
     "license": "GPL-3.0",
     "repoUrl": "https://github.com/SteveTheKiller/KillerScan",
     "releases": [
+      {
+        "tag": "v2.0.1",
+        "assetName": "KillerScan.exe",
+        "size": 7092224,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/SteveTheKiller/KillerScan/releases/download/v2.0.1/KillerScan.exe"
+      },
       {
         "tag": "v2.0.0",
         "assetName": "KillerScan.exe",
@@ -3248,14 +3422,6 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/SteveTheKiller/KillerScan/releases/download/v1.9.5/KillerScan.exe"
-      },
-      {
-        "tag": "v1.9.4",
-        "assetName": "KillerScan.exe",
-        "size": 5746688,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/SteveTheKiller/KillerScan/releases/download/v1.9.4/KillerScan.exe"
       }
     ]
   },
@@ -3268,6 +3434,14 @@
     "license": "MIT",
     "repoUrl": "https://github.com/misal1337/windows-chosen-utilities",
     "releases": [
+      {
+        "tag": "v2.3",
+        "assetName": "Windows.Chosen.Utilities.exe",
+        "size": 1469768,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/misal1337/windows-chosen-utilities/releases/download/v2.3/Windows.Chosen.Utilities.exe"
+      },
       {
         "tag": "v2.2",
         "assetName": "Windows.Chosen.Utilities.exe",
@@ -3323,14 +3497,6 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/misal1337/windows-chosen-utilities/releases/download/v1.11/Windows.Chosen.Utilities.exe"
-      },
-      {
-        "tag": "v1.10",
-        "assetName": "Windows.Chosen.Utilities.exe",
-        "size": 1288704,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/misal1337/windows-chosen-utilities/releases/download/v1.10/Windows.Chosen.Utilities.exe"
       }
     ]
   },
@@ -3438,6 +3604,14 @@
     "repoUrl": "https://github.com/paulchirila2026/SMDWin",
     "releases": [
       {
+        "tag": "v0.4.8",
+        "assetName": "SMDWin.exe",
+        "size": 229332088,
+        "isZip": false,
+        "archHint": "",
+        "downloadUrl": "https://github.com/paulchirila2026/SMDWin/releases/download/v0.4.8/SMDWin.exe"
+      },
+      {
         "tag": "v0.4.7",
         "assetName": "SMDWin.exe",
         "size": 226972792,
@@ -3492,14 +3666,6 @@
         "isZip": false,
         "archHint": "",
         "downloadUrl": "https://github.com/paulchirila2026/SMDWin/releases/download/v0.4.2/SMDWin.exe"
-      },
-      {
-        "tag": "v0.4.1",
-        "assetName": "SMDWin.exe",
-        "size": 221600831,
-        "isZip": false,
-        "archHint": "",
-        "downloadUrl": "https://github.com/paulchirila2026/SMDWin/releases/download/v0.4.1/SMDWin.exe"
       }
     ]
   }
